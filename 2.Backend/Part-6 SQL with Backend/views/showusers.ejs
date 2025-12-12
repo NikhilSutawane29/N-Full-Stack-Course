@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All users</title>
+
+    <style>
+        table,
+        tr,
+        td {
+            border: 1px solid black;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <table>
+
+        <tr>
+            <th>Id</th>
+            <th>Email</th>
+            <th>Username</th>
+        </tr>
+
+
+        <% for (user of users) { %>
+
+            <tr>
+                <td>
+                    <%= user.id %>
+                </td>
+                <td>
+                    <%= user.email %>
+                </td>
+                <td>
+                    <%= user.username %>
+                </td>
+
+
+                <!-- (9) we create a form and inside this form we create a individual button(Edit username), we send GET request through this form. -->
+                 <td>
+                    <form action="/user/<%=user.id%>/edit">
+                        <button>Edit username</button>
+                     </form>
+                 </td>
+
+                 <!-- When we click on Edit username button our request goes on this link - /user/01cc39bb-6455-4c75-95e1-1abc82daba9d/edit - For excepting this request we craete a GET Route in (index.js)file, GO there -->
+
+
+
+
+
+                 <!-- Homework problems -->
+                  <!-- (1) We create a Add button which can add a new user -->
+                    <td>
+                        <form action="/user/new">
+                            <button>Add user</button>
+                        </form>
+                    </td>
+
+
+
+                 <!-- (2) We create a Delete button -->
+                 <td>
+                    <form action="/user/<%=user.id%>/delete">
+                        <button>Delete</button>
+                    </form>
+                 </td>
+                 
+            </tr>
+            <% } %>
+
+
+    </table>
+
+</body>
+
+</html>

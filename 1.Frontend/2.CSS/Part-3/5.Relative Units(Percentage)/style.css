@@ -1,0 +1,176 @@
+/* Ex:1 */
+h1 {
+    border: 2px solid black;
+
+    width: 33.33%;
+    /* Here h1(child) contain 33.33% width relative to the Body(parent) */
+}
+
+
+
+
+
+/* Ex:2 */
+
+/* Parent */
+/* #outer {
+    height: 400px;
+    width: 400px;
+    background-color: rgb(246, 81, 108);
+    margin: 50px;
+} */
+
+/* Child */
+/* #inner {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    margin-left: 10%;   
+     /* Here margin proprty sets according to his parent element(#outer)
+     
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Ex:3 */
+
+/* Parent */
+#outer {
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    background-color: rgb(232, 129, 189);
+
+    font-size: 20px;
+}
+
+/* Child */
+#inner {
+    height: 100px;
+    width: 100px;
+    background-color: cornflowerblue;
+
+    /* Here we want to Double(2em), bigger, smaller,etc. font-size relative to #outer(parent)'s font-size. */
+    font-size: 0.5em;
+
+    padding: 1em;  /* Here means padding:1em means we set padding equal to our #inner(child) font-size. */
+
+}
+
+
+
+/* 1em(10px) 3em(30px) */
+
+/* Here (em)  - means 1times my font-size (equal to its element(NOT Parent element)) */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Ex:4 */
+button {
+    font-size: 50px;
+    border: 5px solid green;
+    border-radius: 15px;
+
+
+
+    /* Here we set [em]'s because in future our font-size changes - so we want to set our padding relative to our font-size - That's why we use [em]  */
+
+    /* Here 1em means equal size of padding to our font-size */
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* Ex:5 -  Drawback of Em:  */
+
+ /* section {
+    font-size: 15px;
+ } */
+
+ /* Snowballing effect - means double from each other */
+ /* div {
+    font-size: 2em;
+ } */
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* To avoid Snowballing effect: we used Rem */
+
+ /* Ex:6 Rem */
+ /* section is root element */
+ section {
+    font-size: 15px;
+ }
+
+ div {
+    font-size: 2rem;
+ }
+
+ 
+

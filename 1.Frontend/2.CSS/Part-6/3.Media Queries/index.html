@@ -1,0 +1,208 @@
+<!-- Media Queries:
+
+    - Media queries are used to apply different styles for different devices.
+
+    - Media queries are used to check many things, such as:
+        - Width and height of the viewport
+        - Width and height of the device
+        - Orientation (is the tablet/phone in landscape or portrait mode?)
+        - Resolution
+
+    - Media queries are used for responsive web design.
+
+
+    Syntax:
+        @media not|only mediatype and (expressions) {
+            CSS-Code;
+        }
+
+    Example:
+        @media only screen and (max-width: 600px) {
+            body {
+                background-color: lightblue;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+    
+    Types of Media Queries:
+
+        1. All: Used for all media type devices.
+        2. Print: Used for printers.
+        3. Screen: Used for computer screens, tablets, smart-phones etc.
+        4. Speech: Used for screen readers that "reads" the page out loud.
+
+
+    
+
+    Ex:
+
+    -  The meaning of the following code is that if the width of the screen is 400px, then the background color of the h1 element will be red.
+
+    @media (width: 400px) {
+        h1 {
+        background-color: red;
+        color: aliceblue;
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+    * Min width and Max width:
+
+        - Min-width: The min-width property is used to set the minimum width of the viewport.
+        - Max-width: The max-width property is used to set the maximum width of the viewport.
+
+        Ex: 
+
+        @media (min-width: 400px) {
+            div {
+                background-color: red;
+                color: aliceblue;
+            }
+        }
+
+        @media (max-width: 400px) {
+            div {
+                background-color: red;
+                color: aliceblue;
+            }
+        }
+
+        - The meaning of the following code is that if the width of the screen is greater than 400px, then the background color of the div element will be red.
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+        * Mixing Min and Max width:
+
+            - The following code will apply the background color red to the div element if the width of the screen is greater than 400px and less than 800px.
+
+            @media (min-width: 400px) and (max-width: 800px) {
+                div {
+                    background-color: red;
+                    color: aliceblue;
+                }
+            }
+
+            - The following code will apply the background color red to the div element if the width of the screen is less than 400px or greater than 800px.
+
+            @media (max-width: 400px), (min-width: 800px) {
+                div {
+                    background-color: red;
+                    color: aliceblue;
+                }
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    * Orientation:
+
+        - The orientation media query is used to apply styles based on the orientation of the viewport.
+
+        - The orientation media query is used to apply styles in both portrait and landscape mode.
+
+        - The orientation media query is used to apply styles in portrait mode.
+
+        - The orientation media query is used to apply styles in landscape mode.
+
+        Ex:
+
+        @media (orientation: portrait) {
+            div {
+                background-color: red;
+                color: aliceblue;
+            }
+        }
+
+        @media (orientation: landscape) {
+            div {
+                background-color: blue;
+                color: aliceblue;
+            }
+        }
+        
+            
+
+            
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Media Queries</h1>
+
+    <div></div>
+
+</body>
+
+</html>

@@ -1,0 +1,214 @@
+<!-- Box Model:
+
+   CSS BOX MODEL EXPLANATION:
+
+   Every HTML element is a box with four main parts:
+
+   1️⃣ Content - The actual text, image, or anything inside the box.
+
+   2️⃣ Padding - Space between the content and the border (inside the box).
+
+   3️⃣ Border - The outline around the padding (optional).
+
+   4️⃣ Margin - Space outside the border (creates distance between elements).
+
+   🔹 Width & height include only the content (unless `box-sizing: border-box` is used).
+
+   🔹 `box-sizing: border-box` makes width/height include padding & border.
+
+
+   * Properties :-
+
+
+    - Height -  By default, it sets the content areaheight of the elements.
+
+    - Note: Height setting for div's content.
+     when we create a <div> in HTMl it can creates a box and whatever we write content in that,it can also create a small box inside div's box.  -  and when we give height to the content, so height can be set in only in content box(which is inside div box) - the height of the div box doesn't change.
+
+
+
+
+
+
+
+
+    - Width - By default, it sets the content area width of the element.
+
+
+
+
+
+
+
+
+
+
+    - Border : 
+    - When we create a border - So it cannot set for content box, it can set for div box(outer box of content)
+    ex: 
+    border-width: 5px
+    border-style: double,dashed,solid;
+    border-color: red;
+
+
+    - Border-sides - To control an individual side of the box.
+
+    - Border-left
+    - Border-right
+    - Border-top
+    - Border-bottom
+
+
+
+  - Border-Radius - Used to round the corners of an element's outer border edge.
+
+  ex:
+  border-radius: 50%;
+  border-radius: 5px;
+
+
+  - I want to create a complete Circle - for that our Height and Width are of same size - because after that a box can create and and you give border-radius = 50
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    - Padding 
+
+  Padding: Adds space inside an element, between its content and its border. 
+
+  Syntax: padding: top right bottom left; (clockwise order) 
+  Example: padding: 10px 20px 15px 5px; 
+
+  Shorthand for equal padding on all sides */
+  Example: padding: 20px; */
+
+  Shorthand for vertical and horizontal padding 
+
+  Example: padding: 10px 20px; (top/bottom = 10px, left/right = 20px) 
+
+  Individual padding properties 
+  padding-top: 10px; 
+  padding-right: 15px; 
+  padding-bottom: 20px; 
+  padding-left: 5px; 
+
+  Padding is part of the box model and affects the element's total size .
+
+  Note: Padding is included in the element's width/height if box-sizing: border-box; 
+
+
+
+
+  Padding Shorthand:
+  
+  #1. for all 4 sides:
+  - padding: 50px;
+
+  #2. top & bottom | left & right
+  - padding: 1px 2px;
+
+  #3. top | left & right | bottom
+  - padding: 1px 2px 3px;
+
+  clockwise:
+  #4. top | left | right | bottom
+  - padding: 1px 2px 3px 4px;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    - Margin :
+
+  Margin: Adds space OUTSIDE an element, creating gaps between elements.
+
+  - Does not affect the element's size but pushes other elements away.
+
+  - Can be set for all sides (margin: 10px), 
+    or individually (margin-top, margin-right, etc.).
+
+  - Negative values pull elements closer (e.g., margin: -10px;).
+
+
+
+  Margin shorthand:
+
+  #1. for all 4 sides:
+  - margin: 50px;
+
+  #2. top & bottom | left & right
+  - margin: 1px 2px;
+
+  #3. top | left & right | bottom
+  - margin: 1px 2px 3px;
+
+  clockwise:
+  #4. top | left | right | bottom
+  - margin: 1px 2px 3px 4px;
+
+
+
+
+-->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Random Heading</h1>
+  <div>
+    Now is the winter of our discontent Made glorious summer by this sun of
+    York; And all the clouds that lour'd upon our house In the deep bosom of
+    the ocean buried. Now are our brows bound with victorious wreaths; Our
+    bruised arms hung up for monuments; Our stern alarums changed to merry
+    meetings, Our dreadful marches to delightful measures. Grim-visaged war
+    hath smooth'd his wrinkled front;
+  </div>
+  <div>
+    And now, instead of mounting barded steeds To fright the souls of fearful
+    adversaries, He capers nimbly in a lady's chamber To the lascivious
+    pleasing of a lute. But I, that am not shaped for sportive tricks, Nor
+    made to court an amorous looking-glass; I, that am rudely stamp'd, and
+    want love's majesty To strut before a wanton ambling nymph; I, that am
+    curtail'd of this fair proportion,
+  </div>
+  <button>Click me</button>
+</body>
+
+</html>

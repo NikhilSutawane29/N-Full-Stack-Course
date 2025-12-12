@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <!-- Name Attribute:  
+
+    - Name of the form control.Submitted with the form as a part of a name/value pair.
+
+    - Here Value - is a Text those we enter in username's input
+
+    - But here Name - is an Attribute which we define with input because when we send data we know what information can send in this input box.
+     
+    -->
+
+
+    <!-- Ex:1 -->
+
+    <form action="/server">
+
+        <div>
+            <label for="username">Username : </label>
+            <input 
+            type="text" 
+            placeholder="enter username" id="username" 
+            name="user">
+           </div>
+    
+           <div>
+            <label for="password">Password : </label>
+            <input type="password" placeholder="enter password" id="password" name="pass">
+           </div>
+
+           <button>Submit</button>
+
+
+           <!-- Output: check name which we give in username's input and password's input -->
+
+           <!--     http://127.0.0.1:3000/server?user = Nikhil & pass = abcd     -->
+
+    </form>
+    
+<hr>
+
+
+
+
+
+
+
+
+    <!-- Ex:2 we copy Youtube URL -->
+
+    <!-- Here this URl we copy from Youtube and search_query(name) = whatever we search(value) like = criket, apple, ball   -->
+     <form action="https://www.youtube.com/results?search_query=google">
+
+        <input type="text" placeholder="search in youtube" name="search_query">
+
+        <button>Search</button>
+
+     </form>
+
+</body>
+</html>

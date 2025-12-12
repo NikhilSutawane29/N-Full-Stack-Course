@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- Name Attribute: Name of the form control. Submitted with the form of as part of a name/value pair - value means text -->
+     <input type="text" placeholder="enter name" id="username" name="username">
+
+     <!-- means we know what type of information can sent here in this example [username info can sent] -->
+
+
+
+     <!-- Ex:1 -->
+     <form action="/server">
+        <div>
+            <label for="username">Enter your username:</label>
+            <input type="text" id="username" placeholder="Enter Username" name="user">
+        </div>
+
+        <div>
+            <label for="pass">Enter your Password:</label>
+            <input type="password" id="pass" placeholder="Enter password">
+        </div>
+
+        <button>Submit</button>
+        <!-- when we click on Button they can go on this URL = [http://127.0.0.1:3000/server?user=hi]  
+         - here name="user" amd its value - which give in user's input[abcd].
+         -->
+
+
+
+
+
+
+         <!-- Ex:2 -->
+         <div>
+            <label for="username">Enter your username:</label>
+            <input type="text" id="username" placeholder="Enter Username" name="user">
+        </div>
+
+        <div>
+            <label for="pass">Enter your Password:</label>
+            <input type="password" id="pass" placeholder="Enter password" name="pass">
+        </div>
+
+        <button>Submit</button>
+        
+         <!-- when we click on Button they can go on this URL = [http://127.0.0.1:3000/server?user=abcd&pass=asjcb] 
+           - here name="user" and its value - which give in user's input[abcd] in browser and name="pass" and its value - which give in user's input[asjcb] in browser
+         -->
+
+
+
+
+
+    <!-- Ex:3 if we want to joint our webpage to any other big website see its URl and see after ? 
+     
+    like in Youtube's URl when we search something they goes into this URL - https://www.youtube.com/results?search_query=hasya+jatra  = ?
+    
+    - in this [search_query=hasya+jatra] its value is hasya+jatra[we searched] 
+    -->
+
+     </form>
+    
+</body>
+</html>

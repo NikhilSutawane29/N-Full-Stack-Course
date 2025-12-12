@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Whatsapp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h3>All Chats!</h3>
+
+    <form method="GET" action="/chats/new">
+
+        <button>New Chat</button>
+
+    </form>
+
+    <% for(let chat of chats) { %>
+        <div class="chat">
+            <p>From : <i><%= chat.from %></i></p>
+    
+            <div class="msg">
+                <p>Message : <%= chat.message %></p>
+
+                <!-- New Topic: Edit Route -->
+                 <form method="GET" action="/chats/<%= chat._id %>/edit">
+
+                    <button>Edit</button>
+
+                 </form>
+                 <br>
+
+
+
+                <!-- New Topic: Delete Route -->
+                 <form method="POST" action="/chats/<%= chat._id %>?_method=DELETE">
+
+                    <button>Delete</button>
+
+                 </form>
+                 <br>
+
+
+
+                 <!-- New: We create a Pop-up for confirmation of delete - so for that we do the following steps: -->
+
+                <form id="delteForm" action="/chats/<%= chat._id %>?method=DELETE">
+
+                    <button type="button" onclick="confirmDelete('<%= chat._id %>')">Delete</button>
+
+                </form>
+
+
+
+
+                <!-- We create a new button -->
+                 <form action="/chats/<%= chat._id %>" method="GET">
+
+                    <button>Show</button>
+                 </form>
+
+
+
+            </div>
+    
+            <p>Received by : <i><%= chat.to %></i></p>
+            <hr>
+
+            <!-- After that we print our date.
+             But we don't want all date information, we can only want date's time information - So for that we can convert our date to string by using toString() method - After that we can split our date by using split() method.
+
+             Split() method - means we can split our string by using a separator like - Ex: (" ") - this means we can split our string by using space - means where space is there we can split our string.
+
+             Example for split() method:
+             let's suppose we have string like this :- (abc_123_abc), so when we apply split() method on this string, suppose .split(" ") - inside this (" ") we can pass our separator - in that separator we define where we can split our string - so here we can split our string by using space(" ") - after that we get an array like this :- [abc, 123, abc] - so here we can split our string by using space(" "). -->
+
+
+            <p>Created at : <%= chat.created_at.toString().split(" ")[4]%></p>
+
+            <!-- here we can split our date by using space(" ") - so we can get an array like this :- [Wed, Oct, 14, 2020, 12:00:00, GMT+0530, (India, Standard, Time)] - so here we can split our date by using space(" ") - so here we can get our time information by using index 4 - so here we can get our time information like this :- 12:00:00 --> 
+             
+
+            
+            <p><%= chat.created_at.toString().split(" ").slice(0, 4).join("-") %></p>
+            <!--  here we can split our date by using space(" ") - But we want to join starting 4 indices of our array - so for that we can use slice() method.
+
+            Slice() method - means we can slice our array by using starting index and ending index - so here we can slice our array by using starting index 0 and ending index 4 - so here we can get our array like this :- [Wed, Oct, 14, 2020] - so here we can get our date information by using slice() method.  -->
+
+            <!-- After that want to join this 4 indices of our array and we want to create a string - so for that we can use join() method - But we want to join this 4 indices of our array by using "-" - so for that we can pass our separator inside join() method - so here we can join this 4 indices of our array by using "-" - so here we can get our date information like this :- Wed-Oct-14-2020 -->
+            
+
+
+        </div>
+        <br> <br>
+    <% } %>
+    
+<script src="/app.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,11 @@
+
+/* we use this style with (instagram.ejs file) inside views folder */
+
+body {
+    background-color: pink;
+}
+
+img {
+    height: 100px;
+    width: 100px;
+}

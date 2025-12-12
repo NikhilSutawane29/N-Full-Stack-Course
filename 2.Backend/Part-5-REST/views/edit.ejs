@@ -1,0 +1,31 @@
+ 
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+ </head>
+ <body>
+
+    <h2>Edit your post</h2>
+    <p>Post id : <%= post.id %></p>
+    <p>Post username : @<%= post.username %></p>
+
+
+
+
+    <!-- Here we want to send PATCH request but in HTML forms we can only send GET or POST request :- 
+     - for sending PATCH reuqest we install [method-override] package - which can convert POST to DElEtE(whatever reuqest we want to change).
+     -->
+
+    <!-- Here in action we use this query override method to send PATCH request - /resource?_method=PATCH  -->
+
+    <form method="post" action="/posts/<%= post.id %>?_method=PATCH">
+        <textarea name="content" rows="10" cols="25"><%= post.content %></textarea>
+        <button>Submit</button>
+    </form>
+    
+    
+ </body>
+ </html>

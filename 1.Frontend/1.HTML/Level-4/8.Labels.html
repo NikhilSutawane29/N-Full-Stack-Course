@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labels</title>
+</head>
+<body>
+
+    <!-- Labels:
+     - Label element represents a capion for an item in a user interface.
+
+     - Generate a connection between the (text and input)
+     
+    -->
+
+    <form action="">
+
+        <label>
+            Username
+            <input type="text" placeholder="Enter Username">
+        </label>
+       
+        <br>
+
+        <label>
+            Password
+            <input type="password" placeholder="Enter password">
+        </label>
+        
+        <br>
+
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Label: Classical Approach we used -->
+
+      <!-- Ex:1 
+
+       <label for="username"></label>
+
+
+
+       <input type="text" id="username" placeholder="username">
+       - id means a unique name which give any element and we cannot give same id to other element
+
+       - When we create a label and label's for = "username" is equal to id = "username",
+       - means connection is built from using Label and id attribute value will be same for label's for and id.
+
+      -->
+       <form action="/action">
+
+        <div>
+            <label for="username">Username : </label>
+            <input type="text" placeholder="enter username" id="username">
+           </div>
+    
+           <div>
+            <label for="password">Password : </label>
+            <input type="text" placeholder="enter password" id="password">
+           </div>
+          
+           <div>
+            <label for="age">Enter Age : </label>
+            <input type="number" placeholder="enter your age" id="age">
+           </div>
+
+       </form>
+       
+      
+
+</body>
+</html>

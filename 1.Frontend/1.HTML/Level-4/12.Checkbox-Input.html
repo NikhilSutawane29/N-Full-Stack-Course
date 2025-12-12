@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- Checkbox - Input Element:
+
+    - You can select Multiple options.
+
+    - If we want to Group multiple checkboxes we give (name attribute is same)
+
+
+
+    <input type="checkbox" name="age" id="age" checked>
+    <label for="age">I am 18+</label>
+
+    - Here checked means already Ticked option.
+    
+    -->
+
+    <form action="/server">
+
+        <input type="checkbox" name="age" id="age" checked>
+        <label for="age">I am 18+</label>
+
+        <button>Submit</button>
+
+
+
+        
+        <!-- Output : when checked 
+        
+        - http://127.0.0.1:3000/server?age=on
+        
+        -->
+
+
+        <!-- Output : when unchecked 
+        
+        - http://127.0.0.1:3000/server?
+        
+        -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Ex:2 Grouping Checkbox - for choosing Subjects -->
+
+        <div>
+            
+            <input type="checkbox" id="math" name="sub" value="math">
+            <label for="math">math</label>
+    
+            <input type="checkbox" id="science" name="sub" value="science">
+            <label for="science">science</label>
+    
+            <input type="checkbox" id="english" name="sub" value="english">
+            <label for="english">english</label>
+
+            <button>Submit</button>
+
+        </div>
+
+    </form>
+
+</body>
+
+</html>

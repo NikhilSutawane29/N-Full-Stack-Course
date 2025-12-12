@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+</head>
+<body>
+
+    <!-- Ex:1 -->
+    <h2>This page belongs to @<%= username %> </h2>
+
+    <button>Follow</button>
+    <button>Message</button>
+
+    <!-- we use JavaScript Conditional Statements like if,else,loops, etc.. -->
+    <h3>Accounts that follow you :</h3>
+    <ul>
+        <% for(let name of followers) { %>
+
+            <!-- we use here name variable -->
+            <li> <%= name %> </li>
+        <% } %>
+    </ul>
+
+    
+</body>
+</html>
+

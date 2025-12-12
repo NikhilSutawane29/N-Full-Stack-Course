@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Button Element: 3 types of button
+     type attribute:
+
+      <button type="submit">Submit</button>
+
+      <button type="button">do something</button>
+
+      <button type="reset">do something</button>
+
+    -->
+
+    <button>hello</button> <!-- No action can perform because button outside the form -->
+
+    <form action="/server">
+        <div>
+            <label for="username">Enter your username:</label>
+            <input type="text" id="username" placeholder="Enter Username">
+        </div>
+
+        <div>
+            <label for="pass">Enter your Password:</label>
+            <input type="password" id="pass" placeholder="Enter password">
+        </div>
+
+        <div>
+            <label for="age">Enter Your Age:</label>
+            <input type="number" placeholder="age" id="age">
+        </div>
+
+        <button type="submit">Submit</button> <!-- action can perform-->
+
+        <button type="button">do something</button><!-- No action can perform-->
+
+        <button type="reset">do something</button> <!-- Refresh all information(data) action can perform-->
+
+        <input type="submit">
+    </form>
+    
+
+
+
+
+
+
+
+
+    <!-- New Topic : Button Using input
+
+    - means we can [create button] using [input Element]
+    -->
+
+    <!-- we create a Normal [click me]button -->
+    <input type="button" value="click me">
+
+    <!-- By doing this we can submit button -->
+    <input type="submit" value="click me">
+
+
+
+</body>
+</html>

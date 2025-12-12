@@ -1,0 +1,154 @@
+
+<!-- Display Property: 
+
+ - It sets whether an element is treated as a block or inline element and the layout used for its children.
+
+ dispaly: inline
+
+ display: block
+
+
+
+
+ Ex: Styling for Inline elements:
+
+ - Height and width for inline elements - browser can ignore.
+
+ - Padding for inline elements: - padding can apply only from left and right only
+
+ - Margin for inline elements: - margin can apply only from left and right only.
+
+
+
+
+
+
+
+ Ex: Styling for Block elements:
+
+ - Height and width for inline elements - browser can apply.
+
+ - Padding for inline elements: - padding can apply for all 4 sides. 
+
+- Margin for inline elements: - margin can apply
+   for all 4 sides.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Display Property: Controls how an element is displayed on the page.
+  
+  Important Values:
+  - block: Takes full width, starts on a new line (e.g., <div>, <p>).
+
+  - inline: Takes only as much width as needed, stays in the same line (e.g., <span>, <a>).
+
+
+
+
+  - inline-block: Like inline, but you can set width, height, and margins.
+
+  - none: Hides the element completely (as if it doesn't exist).
+
+  - flex: Makes the element a flex container (for flexible layouts).
+
+  - grid: Makes the element a grid container (for grid-based layouts).
+
+
+  Example:
+  - display: block;    => Element takes full width and starts on a new line.
+
+  - display: inline;   => Element stays in the same line as other content.
+
+  - display: none;     => Element is hidden and removed from the layout.
+
+  -->
+
+
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+
+    <!-- Ex:1 -->
+    <!-- Block Element -->
+    <!-- 
+    <h2>Heading 1</h2>
+    <h2>Heading 2</h2> 
+    -->
+
+    <!-- Inline Element -->
+    <!-- 
+    <span>Span 1</span>
+    <span>Span 2</span> -->
+
+
+
+
+
+
+
+
+
+
+<!-- Ex:2 - Styling for Inline elements: -->
+
+    <!-- <h1>Random heading</h1>
+
+     <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, explicabo molestiae aut corporis distinctio, qui error minus reprehenderit rem illum saepe quae ad vitae at deleniti ducimus maiores eum eius nulla pariatur, aliquid numquam repellendus earum. Tempora id odio voluptas quod unde enim hic voluptatum officia ad eius consectetur et dicta aliquid, obcaecati maxime quam tempore mollitia iusto ex adipisci itaque officiis molestiae incidunt tenetur. Dignissimos necessitatibus nisi asperiores adipisci laudantium corrupti autem velit, dolorem, deleniti repudiandae labore?Lorem ipsum dolor sit amet consectetur adipisicing elit. Et voluptate quae numquam accusamus quam? Nulla ab saepe fugiat. Non nemo accusamus eos minima error? Dignissimos vero hic eius saepe nostrum, laudantium necessitatibus dolore. Cumque repudiandae voluptatum molestias incidunt magnam nesciunt! Voluptas dolorem, deleniti voluptates libero <span>INLINE</span> blanditiis sed hic commodi excepturi? Aperiam harum nemo, debitis eligendi quam a molestiae nisi aliquam alias inventore laboriosam ex veritatis, perspiciatis culpa necessitatibus repellat animi praesentium tenetur fugiat eum minima nobis. Repellat, facilis possimus. Doloribus, provident, dignissimos illum explicabo atque tempora omnis dolorem expedita unde reiciendis saepe minima eius optio? Sapiente reiciendis fugiat illo. Quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil asperiores ex porro in earum, quo praesentium. Officiis laboriosam commodi praesentium reiciendis! Non in accusamus similique cum repellendus ab nemo omnis nostrum laudantium provident magnam doloremque laborum vel maxime nobis libero quasi obcaecati itaque explicabo soluta, quidem iusto facere. Voluptates quibusdam ut natus. Amet necessitatibus magni libero, accusamus quia at similique cumque quasi nisi voluptate dolores eligendi quaerat totam modi non quas saepe fugit deleniti voluptatum. Cupiditate, quod necessitatibus harum nam recusandae hic error aspernatur sequi dolorem mollitia fugiat? Perspiciatis quibusdam eum nulla suscipit aperiam animi cumque mollitia veniam temporibus expedita?</div> -->
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <!-- Ex:3 Styling for Block elements -->
+
+     <h1>Random heading</h1>
+
+     <div></div>
+
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, explicabo molestiae aut corporis distinctio, qui error minus reprehenderit rem illum saepe quae ad vitae at deleniti ducimus maiores eum eius nulla pariatur, aliquid numquam repellendus earum. Tempora id odio voluptas quod unde enim hic voluptatum officia ad eius consectetur et dicta aliquid, obcaecati maxime quam tempore mollitia iusto ex adipisci itaque officiis molestiae incidunt tenetur. Dignissimos necessitatibus nisi asperiores adipisci laudantium corrupti autem velit, dolorem, deleniti repudiandae labore?Lorem ipsum dolor sit amet consectetur adipisicing elit. Et voluptate quae numquam accusamus quam? Nulla ab saepe fugiat. Non nemo accusamus eos minima error? Dignissimos vero hic eius saepe nostrum, laudantium necessitatibus dolore. Cumque repudiandae voluptatum molestias incidunt magnam nesciunt! Voluptas dolorem, deleniti voluptates libero <span>INLINE</span> blanditiis sed hic commodi excepturi? Aperiam harum nemo, debitis eligendi quam a molestiae nisi aliquam alias inventore laboriosam ex veritatis, perspiciatis culpa necessitatibus repellat animi praesentium tenetur fugiat eum minima nobis. Repellat, facilis possimus. Doloribus, provident, dignissimos illum explicabo atque tempora omnis dolorem expedita unde reiciendis saepe minima eius optio? Sapiente reiciendis fugiat illo. Quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil asperiores ex porro in earum, quo praesentium. Officiis laboriosam commodi praesentium reiciendis! Non in accusamus similique cum repellendus ab nemo omnis nostrum laudantium provident magnam doloremque laborum vel maxime nobis libero quasi obcaecati itaque explicabo soluta, quidem iusto facere. Voluptates quibusdam ut natus. Amet necessitatibus magni libero, accusamus quia at similique cumque quasi nisi voluptate dolores eligendi quaerat totam modi non quas saepe fugit deleniti voluptatum. Cupiditate, quod necessitatibus harum nam recusandae hic error aspernatur sequi dolorem mollitia fugiat? Perspiciatis quibusdam eum nulla suscipit aperiam animi cumque mollitia veniam temporibus expedita?</p>
+
+
+
+  </body>
+  </html>

@@ -1,0 +1,255 @@
+
+#container {
+    height: 700px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    
+    display: flex; /* This will make all the divs to be fix in the container in a row (horizontally) - By default it is row */
+
+
+    /* Flex-Direction */
+    /* if i want to make all the divs to be fix in the container in a column (vertically) */
+    /* flex-direction: column; */
+
+    
+    /* if i want to make all the divs to be fix in the container in a column (vertically) and in reverse order - so its main axis will be from bottom to top */
+    /* flex-direction: column-reverse; */
+    
+
+
+
+    /* if i want to make all the divs to be fix in the container in a row (horizontally) left to right */
+    flex-direction: row;
+
+    /* if i want to make all the divs to be fix in the container in a row (horizontally) and in reverse order - so its main axis will be from right to left */
+    /* flex-direction: row-reverse; */
+
+
+
+
+
+
+    /* Justify-Content */
+    /* flex-start: This will make all the divs to be fix in the container at the start of the main axis */
+    justify-content: flex-start;
+
+
+    /* flex-end: This will make all the divs to be fix in the container at the end of the main axis */
+    /* justify-content: flex-end; */
+
+
+    /* center: This will make all the divs to be fix in the container at the center of the main axis */
+    /* justify-content: center; */
+
+
+
+
+    /* space-between: This will make all the divs to be fix in the container with equal space between them */
+    /* justify-content: space-between; */
+
+
+    /* space-around: This will make all the divs to be fix in the container with equal space around them */
+    /* justify-content: space-around; */
+
+
+    /* space-evenly: This will make all the divs to be fix in the container with equal space around them including the start and end */
+    /* justify-content: space-evenly; */
+
+
+
+
+
+
+
+
+    /* Flex Wrap */
+    /* if i want to make all the divs to be fix in the container in a row (horizontally) and if the divs are overflowing the container then they should be wrapped to the next line */
+    flex-wrap: wrap;
+
+
+
+    /* if i want to make all the divs to be fix in the container in a row (horizontally) and if the divs are overflowing the container then they should be wrapped to the next line and in reverse order */
+    /* flex-wrap: wrap-reverse; */
+
+
+
+    /* if i want to make all the divs to be fix in the container in a row (horizontally) and if the divs are overflowing the container then they should be shrinked */
+    /* flex-wrap: nowrap; This is by default */
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Align-Items */
+    /* if i want to make all the divs to be fix in the container at the start of the cross axis */
+    /* align-items: flex-start; */
+
+
+    /* if i want to make all the divs to be fix in the container at the end of the cross axis */
+    /* align-items: flex-end; */
+
+
+    /* if i want to make all the divs to be fix in the container at the center of the cross axis */
+    /* align-items: center; */
+
+
+    /* if i want to make all the divs to be fix in the container at the baseline of the cross axis */
+    /* align-items: baseline; */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Align-Content */
+    /* if i want to make all the divs to be fix in the container at the start of the cross axis */  
+    /* align-content: flex-start; */
+
+
+    /* if i want to make all the divs to be fix in the container at the end of the cross axis */
+    /* align-content: flex-end; */
+
+
+    /* if i want to make all the divs to be fix in the container at the center of the cross axis */
+    /* align-content: center; */
+
+
+    /* if i want to make all the divs to be fix in the container at the baseline of the cross axis */
+    /* align-content: baseline; */
+
+
+    /* if i want to make all the divs to be fix in the container with equal space between them */
+    /* align-content: space-between; */
+
+
+    /* if i want to make all the divs to be fix in the container with equal space around them */
+    /* align-content: space-around; */
+
+
+    /* if i want to make all the divs to be fix in the container with equal space around them including the start and end */
+    /* align-content: space-evenly; */
+
+
+}
+
+h1 {
+    text-align: center;
+}
+
+#container div {
+    height: 100px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+
+
+
+    /* here our divs are overflowing the container */
+
+    /* So, here we want all our divs to be fix in the container */
+    /* So, we will use flexbox which will help us to fix all the divs in the container */
+
+    /* So, we will give display: flex; property 
+    to the parent of all the divs which is #container */
+    
+
+}
+
+
+
+#orange {
+    
+    /* Align-Self */
+    /* if i want to make this div to be fix at the start of the cross axis */
+    /* align-self: flex-start; */
+
+
+    /* if i want to make this div to be fix at the end of the cross axis */
+    /* align-self: flex-end; */
+
+
+    /* if i want to make this div to be fix at the center of the cross axis */
+    /* align-self: center; */
+
+
+    /* if i want to make this div to be fix at the baseline of the cross axis */
+    /* align-self: baseline; */
+
+
+    /* if i want to make this div to be fix at the stretch of the cross axis */
+    /* align-self: stretch; */
+
+
+
+
+
+
+
+
+
+
+
+    /* flex-basis */
+    /* if i want to give the width of this div to be 200px */
+    /* flex-basis: 200px; */
+    
+}
+
+
+
+
+
+#blue {
+    /* flex-basis: 400px; */
+
+    /* flex-grow */
+    /* if there is some extra space in the container then this div should take that extra space */
+    /* flex-grow: 1; */
+
+    /* if i want to give this div more space than the other divs */
+    /* flex-grow: 2; */
+
+
+
+    /* i limit the maximum space that this div can take */
+    /* max-width: 400px; */
+
+
+    /* i can also set min-width */
+    /* min-width: 200px; */
+
+
+
+
+
+    /* flex-shrink */
+    /* if i want to shrink this div */
+    flex-shrink: 1; 
+
+    
+
+
+     
+
+
+
+}

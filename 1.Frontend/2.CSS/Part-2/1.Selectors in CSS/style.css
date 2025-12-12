@@ -1,0 +1,416 @@
+ /* Universal Selectors: 
+
+ - The universal selector (*) selects all elements on a page.
+- It is used to apply a style to all elements on a page.
+- It is used to reset the default styles of the elements.
+
+ex: 
+* {
+    font-family: 'Courier New', Courier, monospace;
+}
+ 
+ */
+
+
+ * {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: aliceblue;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* Element Selector:
+ 
+    - The element selector selects all elements with the specified element name.
+
+    ex:
+   
+    h3 {
+        color: red;
+    }
+ 
+ Or
+
+ - When i want to give same style to all the h1 and h3 tags. we use :-
+
+    h1, h3 {
+        color: #b92b27;
+    }
+
+ */
+
+ h1,
+ h3 {
+    color: #b92b27;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* ID Selector:
+
+ - Selects an element bases on its ID attribute.
+
+- The ID selector is used to select a [single element] with a specific id attribute.
+
+- The id of an element should be unique within a page, so the ID selector is used to select one unique element!
+
+- The ID selector is defined with a "#" symbol.
+
+- The ID selector uses the id attribute of an HTML element to select a specific element.
+
+ex:
+
+#para1 {
+    text-align: center;
+    color: red;
+}
+ 
+ 
+ */
+
+ #login {
+    background-color: aliceblue;
+ }
+
+ #signup {
+    background-color: #b92b27;
+    color: white;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* Class Selector:
+
+    - Selects an element based on its class attribute.
+
+    - The class selector is used to select one or more elements with a specific class attribute.
+
+    - The class selector is defined with a "." symbol.
+
+    - You can use the [same class on multiple elements], and you can use multiple classes on the same element.
+
+    ex:
+
+      .class {
+         text-align: center;
+      }
+
+      Here we want to give bachground color to all the upvote buttons.
+    */
+
+ .upvote {
+    background-color: #b92b27;
+    color: white;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* Descendent Selector:
+
+      - The descendant selector selects all elements that are descendants of a specified element.
+
+      - A descendant is a child, grandchild, great-grandchild, and so on.
+
+      - The descendant selector is specified by writing the selector of the parent element, followed by a space, followed by the selector for the descendant elements.
+
+      ex:
+
+      - Selects all paragraph elements inside <div> elements:
+
+      div p {
+         property: value;
+      }
+
+      - Here we want to selects only those <a> tags which are inside <p> tags. 
+      OR :
+      - We give class to the <p> tag which is class="post" and then select the <a> tag which is inside that <p> tag.
+
+    */
+
+    .post a {
+      color: blueviolet;
+      background-color: bisque;
+    }
+
+    /* 
+    - we can get multiple level in descendent selector.  
+    */
+
+    nav ul li a {
+      color: hotpink;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Adjacent Sibling Combinator:
+
+      - The adjacent sibling combinator (+) selects an element that is immediately preceded by a sibling element.
+
+      - The combinator is placed between two selectors.
+
+      - It matches only the second element if it immediately follows the first element, and both are children of the same parent element.
+
+      - The combinator is used to select an element that is immediately preceded by a sibling element.
+
+   ex:
+
+      - Selects all <p> elements that are placed immediately after <h2> elements:
+
+   <p> </p>        
+   <h3> </h3>
+
+   p + h3 {
+      color: red;
+    
+      - Here p and h3 are at the same level, so this is called sibling.
+    
+    */
+
+    p + h3 {
+      text-decoration: underline;
+    }
+
+       /*
+        We give light blue color to class = "upvote" immediately comes button
+       */
+
+    .upvote + button {
+      background-color: cornflowerblue;
+      color: darkblue;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Child Combinator:
+    
+      - The child combinator (>) selects an element that is a direct child of another element.
+
+      - The combinator is placed between two selectors.
+
+      - It matches only the second element if it is the immediate child of the first element.
+
+      - The combinator is used to select an element that is a direct child of another element.
+
+      ex:
+
+      - Selects all <p> elements that are direct children of a <div> element:
+
+      <div> <p> </p> </div> - here p are direct child of div.
+
+      div > p {
+         color: red;
+      }
+    
+    - Here we want to give background-color to our childern tag which is <input> which is direct child of <div> tag.   
+
+    */
+
+    div > input {
+      background-color: rgb(232, 196, 184);
+      color: white;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Attribute Selector:
+
+      - The attribute selector selects elements based on the presence or value of an attribute.
+
+      - The attribute selector is used to select elements with a specified attribute.
+
+      - The attribute selector is specified by writing the element, followed by a square bracket, followed by the attribute name, followed by an operator, followed by the attribute value, and ending with a square bracket.
+
+      - The attribute selector is used to select elements with a specified attribute.
+
+      - The attribute selector is used to select elements based on the presence of an attribute, the value of an attribute, or the value of an attribute that contains a specified value.
+
+      ex:
+
+      - Selects all elements with a target attribute:
+
+      [target] {
+         property: value;
+      }
+
+      - Here we want to change the color of input's type based on their type attribute - like :
+      - if username is there so it can be red color
+      - if password is there so it can be green color
+    
+    */
+
+      input[type="text"] {
+         color: green;
+      }
+
+      input[type="password"] {
+         color: rgb(240, 12, 12);
+      }
+
+      /* we can also do with attribute's presence. */
+      input[type] {
+         background-color: ghostwhite;
+      }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

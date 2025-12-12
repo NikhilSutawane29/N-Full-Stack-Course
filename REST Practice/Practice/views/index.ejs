@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <h2>Instagram Page</h2>
+
+    <% for(post of posts) { %>
+
+        <div class="insta-post">
+
+            <!-- Post Header -->
+            <div class="post-header">
+                <img src="https://www.shutterstock.com/image-photo/orange-roan-english-cocker-spaniel-front-1897614220"
+                    alt="">
+                <strong>Username</strong>
+            </div>
+
+            <img class="post-image"
+                src="https://www.shutterstock.com/image-photo/close-image-tricolor-border-collie-running-1372341329"
+                alt="">
+
+            <div class="post-footer">
+                <button>❤️ Like</button>
+                <button>💬 Comment</button>
+                <p><strong>username</strong> This is a caption for the post.</p>
+            </div>
+
+        </div>
+
+        <% } %>
+
+</body>
+
+</html>

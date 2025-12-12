@@ -1,0 +1,134 @@
+ div {
+     height: 100px;
+     width: 100px;
+     background-color: seagreen;
+     text-align: center;
+     border: 2px solid black;
+     margin: 20px;
+     display: inline-block;
+ }
+
+
+ /* Ex:1 */
+ #static {
+     background-color: chocolate;
+     position: static;
+
+     top: 100px;
+     left: 100px;
+
+     /* Here position is static so top, left, right, bottom will not work */
+ }
+
+
+
+
+
+ /* Ex:2 */
+ #relative {
+     background-color: yellow;
+     position: relative;
+
+     top: 100px;
+     /* right offset */
+     left: 100px;
+     /* left offset */
+
+     /* Here position is relative so top, left, right, bottom will work */
+ }
+
+
+
+
+
+
+
+ /* Ex:3 */
+ #absolute {
+     background-color: rgb(237, 130, 130);
+     position: absolute;
+     /* relative to the nearest positioned ancestor */
+
+     top: 100px;
+     /* right offset */
+     left: 100px;
+     /* left offset */
+
+     /* Here position is absolute so top, left, right, bottom will work */
+ }
+
+
+
+
+
+
+
+
+
+ /* Ex:4 */
+ #fixed {
+     background-color: rgb(52, 246, 223);
+     position: fixed;
+     /* relative to the viewport */
+
+     top: 100px;
+     /* right offset */
+     left: 100px;
+     /* left offset */
+
+     /* Here position is fixed so top, left, right, bottom will work */
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

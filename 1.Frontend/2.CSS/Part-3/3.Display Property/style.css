@@ -1,0 +1,62 @@
+
+/*  Ex:1
+
+h2 {
+    display: inline;   h2 is a block elemnt - but here we give [inline] - h2 can acts like inline element. 
+
+    background-color: orange;
+}
+
+span {
+    display: block;  =>  span is a inline elemnt - but here we give [block] - span can acts like inline element. 
+
+    background-color: rgb(176, 242, 106);
+} 
+    
+*/
+
+
+
+
+
+
+
+
+/* Ex:2 - Styling for Inline elements */
+span {
+    /* background-color: rgb(37, 191, 242); */
+    border: 2px solid black;
+
+    height: 100px; /* here when we give height to the span element the Browser can ignore */
+
+    width: 200px;  /* here when we give width to the span element the Browser can ignore */
+
+
+    padding: 50px;  /* here padding can implement, but padding can merge with our content - padding only sets from left and right only.  */
+
+    margin: 20px;  /* here margin can implement, but margin can merge with our content - margin only sets from left and right only.  */
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Ex:3 - Styling for Block elements */
+div {
+    border: 2px solid black;
+    height: 100px;
+    width: 200px;
+    padding: 50px;
+    margin: 20px;
+}

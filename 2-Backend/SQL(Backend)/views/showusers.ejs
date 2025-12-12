@@ -1,0 +1,35 @@
+<h1>Users Table</h1>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Username</th>
+      <th>Email</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% users.forEach(user => { %>
+      <tr>
+        <td><%= user.id %></td>
+        <td><%= user.username %></td>
+        <td><%= user.email %></td>
+        <td>
+          <!-- Edit Button -->
+          <a href="/user/<%= user.id %>/edit">Edit</a>
+
+          <!-- Delete Button -->
+          <form action="/user/<%= user.id %>?_method=DELETE" method="post" style="display:inline;">
+            <button type="submit">Delete</button>
+          </form>
+        </td>
+      </tr>
+    <% }); %>
+  </tbody>
+</table>
+
+<!-- Add User Button -->
+<a href="/add-user">
+  <button>Add User</button>
+</a>

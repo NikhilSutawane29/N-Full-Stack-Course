@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Emmets -->
+
+    <!-- Ex:1 - parent child relation: like Nesting.
+     parent
+       |
+     child
+    -->
+     <p><img src="" alt=""></p>
+     <!-- in this p(parent)
+                  |
+                img(child)
+     -->
+    
+
+     <!-- Ex:2 -->
+     <main>
+        <p>
+            <ul>
+                <li></li>
+            </ul>
+        </p>
+     </main>
+     <!-- 
+     main(parent)
+       |
+     p(child) (ul's parent and main's child)
+       |
+     ul(child) (li's parent and p's child)
+       |
+     li(child)
+     -->
+
+
+
+
+
+     <!-- Ex:3 - in this - nav > ul > li 
+      If you want to write directr code you can write this (nav>ul>li):
+     --> 
+      <nav>
+        <ul>
+            <li></li>
+        </ul>
+      </nav>
+
+
+
+
+
+
+
+
+
+
+
+      <!--New Topic: Siblings - on same level
+                     parent
+            |           |          |
+          child1      child2     child3  - same level
+        
+        -->
+
+         <!-- EX:1 -->
+          <p>
+            <div></div>
+            <img src="" alt="">
+          </p>
+          <!-- In this code:
+                p(parent)   
+                 |     | 
+                div(element)   img(element)  on same level 
+          means our dibv and img is a Siblings
+          -->
+
+
+
+
+
+          <!-- EX:2 
+           If you want to write directr code you can write this (p > div + img):
+           - means here only one (Parent) and inside this (Parent) there are (Two elements) which are Siblings
+         -->
+         <p>
+            <div></div>
+            <img src="" alt="">
+          </p>
+
+
+
+
+
+
+
+
+
+
+
+
+          <!--New Topic: Multiplications - like
+          ul>li*5 - means 5 <li>'s prints inside <ul>
+           -->
+           <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+           </ul>
+
+
+
+
+
+
+
+
+           
+
+
+
+
+
+
+</body>
+</html>

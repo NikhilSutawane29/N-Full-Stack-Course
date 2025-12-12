@@ -1,0 +1,36 @@
+ 
+
+.card {
+    width: 200px;
+    height: 290px;
+    border: 2px solid black;
+
+    display: inline-block; /* inline-block means - we can set in same line */
+    margin: 10px;
+
+    border-radius: 5px;
+
+    box-shadow: 0 4px 9px rgb(28, 27, 27); /* 2px 4px 8px grey means - 2px for left, 4px for top, 8px for blur, grey for color */
+
+    transition: 0.5s;
+}
+
+img {
+    width: 100%; /* 100% means - 100% of the parent element */
+
+    border-radius: 5px 5px 0 0; /* 5px 5px 0 0 means - top-left: 5px, top-right: 5px, bottom-right: 0, bottom-left: 0 */
+}
+
+.desc {
+    padding: 0 2px 0 2px;
+    text-align: center;
+}
+
+
+.card:hover {
+    box-shadow: 0 8px 16px rgb(207, 28, 28); /* 2px 4px 8px grey means - 2px for left, 4px for top, 8px for blur, grey for color */
+}
+
+
+
+

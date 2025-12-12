@@ -1,0 +1,544 @@
+ 
+
+<!-- Note:-
+
+    - display: flex; - is a block level element.
+
+    * But if we want to make it inline then we can use display: inline-flex;
+
+    
+ 
+    - Flexbox property only works on the parent container and not on the child elements.lik
+
+    - Flexbox property is used to align the child elements of the parent container.
+
+    - Flexbox property is used to align the child elements of the parent container in a row or column.
+
+    ex:
+
+    <div>
+
+        <h1>Hey There</h1>
+
+        <div> <h1>Hello</h1> </div>
+
+    </div>
+
+    - In the above example, here our parent container is div(Flex container) and the child elements are div(Flex items) only and not h1 because h1 is not a direct child of the parent container div.
+
+    - So, i can only give flexbox property to the parent container div and not to the child elements h1 and div.
+
+
+    
+ 
+
+-->
+
+
+
+
+
+
+<!-- Flexbox:
+
+- Flexible Box Layout : - Module, makes it easier to design a flexible responsive layout structure without using float or positioning.
+
+- It is a one-dimensional layout method for laying out items in rows or columns.
+
+- Items flex to fill additional space and shrink to fit into smaller spaces.
+
+- Flexbox is best for arranging items in a single direction either in a row or a column.
+
+
+- Flexbox Container Properties:
+    1. display: flex;
+    2. flex-direction: row | row-reverse | column | column-reverse;
+    3. flex-wrap: nowrap | wrap | wrap-reverse;
+    4. flex-flow: <flex-direction> <flex-wrap>;
+    5. justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;
+    6. align-items: stretch | flex-start | flex-end | center | baseline;
+    7. align-content: stretch | flex-start | flex-end | center | space-between | space-around;
+
+
+ 
+
+
+
+- Flex Model:
+    1. Main Axis: The main axis of a flex container is the primary axis along which flex items are laid out.
+
+    2. Main Start | Main End: The flex items are placed within the container starting from the main start and going to the main end.
+
+    3. Main Size: The width or height of a flex container is the main size.
+
+    4. Cross Axis: The axis perpendicular to the main axis is called the cross axis.
+
+    5. Cross Start | Cross End: Flex lines are filled with items and placed into the container starting on the cross start side of the flex container and going toward the cross end side.
+
+    6. Cross Size: The width or height of a flex container is the cross size.
+
+
+
+
+
+    Ex: 
+    - in our browser, we create a div and we give it any flex property.
+
+    - if we give flex property's direction = row, then the horizontal axis will be the main axis and the vertical axis will be the cross axis.
+
+    - if we give flex property's direction = column, then the vertical axis will be the main axis and the horizontal axis will be the cross axis.
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Topics of Flexbox:
+
+
+    [1] Display Flex:
+
+    - The display property is used to define a flex container.
+
+    - The display property is set to flex to create a flex container.
+
+    - The flex container is the parent element and the flex items are the children.
+
+
+    Ex:
+
+    - we create a div and inside that div, we create 3 divs.
+
+    - we give the parent div a class name of container.
+
+    - we give the container class a display property of flex.
+
+    - we give the child divs a class name of item.
+
+    - So, the parent div is the flex container and the child divs are the flex items.
+
+
+
+
+*  So whenever we want to give a Flexbox property to many items at once, we give the flex property like [display: flex;] to the parent div and then all the child divs will be affected by that flex property.
+
+
+
+
+
+
+
+
+
+
+
+[2] Flex Direction:
+
+- It sets how the flex items are placed in the flex container, along which axis and direction they are placed.
+
+* flexbox-direction: row | row-reverse | column | column-reverse;
+
+    1. flexbox-direction: row; main axis, left to right.(default)
+
+    2. flexbox-direction: row-reverse; main axis, right to left.
+
+    3. flexbox-direction: column; main axis, top to bottom.
+
+    4. flexbox-direction: column-reverse; main axis, bottom to top.
+
+
+
+
+
+
+
+
+
+
+[3] Justify Content:
+
+- Tells how the browser distributes space between and around content items along the main-axis of the current line of the flex container.
+
+- It helps to align the flex items.
+
+- It works along the main axis.
+
+- It is used to align the flex items in the main axis.
+
+- It is used to align the flex items in the main axis of the current line of the flex container.
+
+- It is used to align the flex items when the items do not use all the available space on the main-axis.
+
+
+
+
+* justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;
+
+    1. justify-content: flex-start; items are packed toward the start of the flex-direction.
+
+    2. justify-content: flex-end; items are packed toward the end of the flex-direction.
+
+    3. justify-content: center; items are centered along the line.
+
+    4. justify-content: space-between; items are evenly distributed in the line; first item is on the start line, last item on the end line.
+
+    5. justify-content: space-around; items are evenly distributed in the line with equal space around them.
+
+    6. justify-content: space-evenly; items are distributed so that the spacing between any two items is equal.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ [4] Flex Wrap:
+
+    - Sets whether the flex items are forced onto one line or can wrap onto multiple lines.
+
+    - It is used to control the direction in which the flex items are placed in the flex container.
+
+    - General example are : if we create a container and inside that container there are 5 items, and we give 100px width to that conatiner and again we give 100px width to each item - In that case flexbox will automatically adjust the items in the container, with 20px of width each item   -  But whenver we do display: fles; to the container, in that case we want to give width 100px to each item => so this 100px width will be ignored because of the flex property. So, in that case we use flex-wrap property to wrap the items in the container.
+
+    - Wrap means - if in one line, the items are not adjusting properly, then we can wrap the items in the next line.
+
+
+    
+    * flex-wrap: nowrap | wrap | wrap-reverse;
+
+    1. flex-wrap: nowrap; all flex items are on one line.
+
+    2. flex-wrap: wrap; flex items wrap onto multiple lines, from top to bottom.
+
+    3. flex-wrap: wrap-reverse; flex items wrap onto multiple lines, from bottom to top.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[5] Align Items:
+
+ - Distributes our items along the cross axis.
+
+    - It is used to align the flex items in the cross axis.
+
+    - It is used to align the flex items in the cross axis of the current line of the flex container.
+
+    - It is used to align the flex items when the items do not use all the available space on the cross-axis.
+
+    - It is used to align the flex items when the items are smaller than the cross size.
+
+    - It is used to align the flex items when the items are larger than the cross size.
+
+    - It is used to align the flex items when the items are stretched.
+
+    - It is used to align the flex items when the items are baseline aligned.
+
+    - It is used to align the flex items when the items are aligned to the start of the cross axis.
+
+    - It is used to align the flex items when the items are aligned to the end of the cross axis.
+
+    - It is used to align the flex items when the items are centered along the cross axis.
+
+    - It is used to align the flex items when the items are aligned with space between them.
+
+    - It is used to align the flex items when the items are aligned with space around them.
+
+
+
+
+
+    * align-items: stretch | flex-start | flex-end | center | baseline;
+
+    1. align-items: stretch; stretch to fill the container.
+
+    2. align-items: flex-start; items are placed at the start of the cross axis.
+
+    3. align-items: flex-end; items are placed at the end of the cross axis.
+
+    4. align-items: center; items are centered in the cross axis.
+
+    5. align-items: baseline; items are aligned such as their baselines align.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[6] Align Content:
+
+ - It sets the distribution of space between and around content items along a flexbox's cross-axis.
+
+    - It is used to align the flex lines in the cross axis.
+
+    - It is used to align the flex lines in the cross axis of the flex container.
+
+    - It is used to align the flex lines when the items do not use all the available space on the cross-axis.
+
+    - It is used to align the flex lines when the items are smaller than the cross size.
+
+    - It is used to align the flex lines when the items are larger than the cross size.
+
+    - It is used to align the flex lines when the items are stretched.
+
+    - It is used to align the flex lines when the items are baseline aligned.
+
+    - It is used to align the flex lines when the items are aligned to the start of the cross axis.
+
+    - It is used to align the flex lines when the items are aligned to the end of the cross axis.
+
+    - It is used to align the flex lines when the items are centered along the cross axis.
+
+    - It is used to align the flex lines when the items are aligned with space between them.
+
+    - It is used to align the flex lines when the items are aligned with space around them.
+
+
+    * align-content: stretch | flex-start | flex-end | center | space-between | space-around;
+
+    1. align-content: stretch; stretch to fill the container.
+
+    2. align-content: flex-start; items are placed at the start of the cross axis.
+
+    3. align-content: flex-end; items are placed at the end of the cross axis.
+
+    4. align-content: center; items are centered in the cross axis.
+
+    5. align-content: space-between; items are evenly distributed in the cross axis; first item is on the start line, last item on the end line.
+
+    6. align-content: space-around; items are evenly distributed in the cross axis with equal space around them.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[7] Align Self:
+
+  - Aligns an item along the cross axis
+
+  * align-self: auto | stretch | flex-start | flex-end | center | baseline;
+
+    1. align-self: auto; default value.
+
+    2. align-self: stretch; stretch to fill the container.
+
+    3. align-self: flex-start; items are placed at the start of the cross axis.
+
+    4. align-self: flex-end; items are placed at the end of the cross axis.
+
+    5. align-self: center; items are centered in the cross axis.
+
+    6. align-self: baseline; items are aligned such as their baselines align.
+
+
+
+Note: align self has higher priority than align items. So, if we give align-self to any item, then it will override the align-items property of the parent container.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[8] Flex Sizing:
+
+    [1] flex-bais: 1;  // default value
+
+    - It sets the initial main size of a flex item.
+
+    - It is used to set the initial size of a flex item before the remaining space is distributed. 
+
+    ex: 
+
+     - If i set flex-basis: 200px; to any item, then that item will take 200px width when flex-direction is row because row is the main axis.
+
+    - If i set flex-basis: 200px; to any item, then that item will take 200px height when flex-direction is column because column is the main axis.
+
+
+
+
+
+    [2] flex-grow: 1;  // default value
+
+    - It specifies how much a flex container's remaining space should be assigned to the flex item's main size.
+
+    - It is used to set the ability for a flex item to grow if necessary.
+
+    ex: 
+
+    - If i set flex-grow: 1; to any item, then that item will take the remaining space of the container.
+
+    - If i set flex-grow: 2; to any item, then that item will take the double space of the remaining space of the container.
+
+
+
+
+    [3] flex-shrink: 1;  // default value
+
+    - It specifies how much a flex item will shrink relative to the rest of the flex items.
+
+    - It is used to set the ability for a flex item to shrink if necessary.
+
+    ex:
+
+    - If i set flex-shrink: 1; to any item, then that item will shrink if necessary.
+
+    - If i set flex-shrink: 2; to any item, then that item will shrink double if necessary.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    * Shorthand Property:
+
+    [1] flex: flex-grow | flex-shrink |  flex-basis;
+
+    - The flex property is the shorthand for flex-grow, flex-shrink, and flex-basis properties.
+
+    - The flex property sets the flexible length on flexible items.
+
+    flex: 2 2 100px
+
+    [2] flex-grow | flex-basis
+
+    flex: 2 100px;
+
+    [3] flex-grow(unitless)
+
+    flex: 2;
+
+    [4] flex-basis
+
+    flex: 100px;
+
+
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Flexbox Playground</h1>
+
+    <div id="container">
+        <div style="background-color: rgb(147, 70, 242);">voilet</div>
+        <div style="background-color: rgb(52, 13, 89);">indigo</div>
+        <div id="blue" style="background-color: rgb(8, 118, 228); height: 75px;">blue</div>
+        <div style="background-color: rgb(103, 227, 14);">green</div>
+        <div style="background-color: rgb(221, 232, 8);">yellow</div>
+        <div id="orange" style="background-color: rgb(216, 125, 5); height: 200px; font-size: 3.5em;">orange</div>
+        <div style="background-color: rgb(223, 13, 66);">red</div>
+    </div>
+    
+</body>
+</html>
+
+

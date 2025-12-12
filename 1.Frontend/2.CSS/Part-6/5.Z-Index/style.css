@@ -1,0 +1,38 @@
+ 
+.box {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+}
+
+.one {
+    background-color: aqua;
+    position: relative; /* we do relative because we want to move the element from its original position */
+
+    z-index: 1; /* we use Z-index property on those box no. which we want to display on top  - So here box no.1(.one) can overlap on box no.2(.two) because box no.1 is comes before box no.2 in HTML code. So if we want to display box no.1 on top then we use z-index property on box no.1  - But we must define its position property first  and then its z-index property  => So SEE on box no.1(.one) */
+}
+
+
+.two {
+    background-color: chocolate;
+
+    position: relative; /* we do relative because we want to move the element from its original position */
+    bottom: 50px; /* Move the element 50px from the bottom */
+
+    /* after that our box no.2(.two) is comes on upper side of box no.1(.one) and that's box no.2 is overlap on box no.1  -  So in that case when we want to control the overlapping of the elements then we use z-index property */
+
+
+
+    /* we use Z-index property on those box no. which we want to display on top  - So here box no.2(.two) can overlap on box no.1(.one) because box no.2 is comes after box no.1 in HTML code. So if we want to display box no.1 on top then we use z-index property on box no.1  - But we must define its position property first  and then its z-index property  => So SEE on box no.1(.one) */
+
+
+    /* z-index property is used to control the overlapping of the elements. The element with the highest z-index value will be displayed on top. If two elements have the same z-index value, the element that comes last in the HTML code will be displayed on top. */
+
+    /* z-index: 2; */
+    /* z-index: -1; */
+
+    }
+
+.three {
+    background-color: pink;
+}

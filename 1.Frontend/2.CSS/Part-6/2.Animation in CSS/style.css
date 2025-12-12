@@ -1,0 +1,101 @@
+ 
+.box {
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+
+
+
+
+    /* animation-name: fontAnimation; */
+
+    /* animation: colorAnimate; */
+
+    animation: colAnimate;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    
+    /* animation-iteration-count: infinite;  */
+    /* animation-direction: alternate; */
+
+    animation-iteration-count: 3;  /* 3 times our animation will run */
+
+    animation-direction: normal;
+
+
+    /* animation-fill-mode: forwards;  
+    animation-play-state: running; */
+
+
+
+    /* Shorthand */
+    animation: widthAnimate 3s ease-in 0s 3 normal forwards running;
+
+
+}
+
+
+
+
+
+
+
+
+@keyframes colAnimate {
+    0% {
+        background-color: aqua;
+    }
+
+    50% {
+        background-color: blueviolet;
+    }
+
+    80% {
+        background-color: indianred;
+    }
+
+    100% {
+        background-color: red;
+    }
+}
+
+
+
+
+@keyframes widthAnimate {
+    from {
+        width: 10px;
+        background-color: aqua;
+    }
+
+    to {
+        width: 500px;
+        background-color: red;
+        border-radius: 50px;
+    }
+}
+
+
+@keyframes fontAnimation {
+    from {
+        font-size: 20px;
+    }
+
+    to {
+        font-size: 40px;
+    }
+}
+
+
+@keyframes colorAnimate {
+    from {
+        background-color: pink;
+    }
+
+    to {
+        background-color: green;
+    }
+}
+
+

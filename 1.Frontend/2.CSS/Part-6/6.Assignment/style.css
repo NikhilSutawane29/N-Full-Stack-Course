@@ -1,0 +1,146 @@
+ 
+ /* Ex:1 */
+ .container {
+    margin: 0;
+    padding: 0;
+    height: 100vh; 
+    display: grid; 
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    grid-gap: 10px;
+ }
+
+ .container div {
+    background-color: pink;
+    font-size: 1.5rem;   
+ }
+
+ .header {
+    grid-column: 1 / span 12;  /* means it will start from 1st column and span upto 12 columns */ 
+ }
+
+ .sidebar {
+    /* here it needs 10 row and 3 column so we do like this: - */
+    grid-column: 1 / span 3;  /* means it will start from 1st column and span upto 3 columns */
+    grid-row: 2 / span 10;  /* means it will start from 2nd row and span upto 10 rows */
+ }
+
+ .navigation {
+    grid-column: 4 / span 6; /* means it will start from 4th column and span upto 6 columns - here 4th column because 3 columns are already occupied by sidebar */
+ }
+
+ .main {
+    grid-column: 4 / span 6;  
+    grid-row: 3 / span 9; /* means it will start from 3rd row and span upto 9 rows - here 3rd row because 2 rows are already occupied by header and sidebar */
+ }
+
+ 
+ .ads {
+    grid-column: 10 / span 3; /* means it will start from 10th column and span upto 3 columns  - here 10th column because 9 columns are already occupied by navigation and main */
+
+    grid-row: 2 / span 10; /* means it will start from 2nd row and span upto 10 rows */
+ }
+
+ .footer {
+    grid-column: 1 / span 12;  /* means it will start from 1st column and span upto 12 columns - here 1st column because 12 columns are already occupied by header, sidebar, navigation, main and ads */
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* Ex:2 - here use media queries and change the layout when the viewport width goes below 720px  */
+
+    @media (max-width: 720px) {
+        .header {
+            grid-column: 1 / span 12;  
+        }
+
+        .navigation {
+            grid-column: 1 / span 12; 
+            grid-row: 2;  
+
+            /* these means that navigation will start from 1st column and span upto 12 columns and it will start from 2nd row and span upto 1 row */
+        }
+
+        .sidebar {
+            grid-column: 1 / span 3;
+            grid-row: 3 / span 9;
+        }
+
+        .main {
+            grid-column: 4 / span 9;
+            grid-row: 3 / span 9;
+        }
+
+        .ads {
+            grid-column: 1 / span 3;
+            grid-row: 12;  
+        }
+
+        .footer {
+            grid-column: 4 / span 9;
+            grid-row: 12;
+        }
+    }
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Ex:3 */
+    .loader {
+        border: 16px solid #f3f3f3;
+        border-top: 16px solid goldenrod;
+        border-radius: 50%;
+        width: 120px;
+        height: 120px;
+        animation: spin 2s linear infinite; 
+    }
+
+
+    @keyframes spin {
+        0% {
+            transform: rotate(0deg);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+

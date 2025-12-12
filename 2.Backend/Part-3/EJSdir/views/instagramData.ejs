@@ -1,0 +1,36 @@
+<!-- Here we Remove <head></head> tag and shift into (head.ejs) file which is in views folder and we include here using this below following tags. -->
+
+<%- include("includes/head.ejs") %>
+
+    <body>
+
+        <!-- Ex:1 -->
+        <h2>This page belongs to @<%= data.name %>
+        </h2>
+
+        <button>Follow</button>
+        <button>Message</button>
+
+        <!-- we show followers and following -->
+        <p>
+            Followers : <%= data.followers %> &nbsp; &nbsp; Following : <%= data.following %>
+        </p>
+
+        <hr>
+
+        <!-- we show post -->
+        <% for(let post of data.posts) { %>
+
+            <img src="<%= post.image %>" alt="some image">
+
+            <p>
+                Likes : <%= post.likes %> &nbsp; &nbsp; comments : <%= post.comments %>
+            </p>
+
+            <% } %>
+
+                <%- include("includes/footer.ejs") %>
+                    <script src="/app.js"></script>
+    </body>
+
+    </html>

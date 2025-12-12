@@ -1,0 +1,27 @@
+<!-- (9) - 3rd Route -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Username</title>
+</head>
+<body>
+
+    <h2>You are about to edit this user: <%= user.email %></h2>
+
+    <!-- We send PATCH request - but we cannot send PATCH request from this way - so we can install (method-override) package -->
+    <form action="/user/<%= user.id %>?_method=PATCH" method="post">
+        <label for="username">Username:</label>
+        <textarea name="username" id="username" required><%= user.username %></textarea>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="Enter password" required>
+
+        <button type="submit">Edit</button>
+    </form>
+    
+</body>
+</html>
+
+

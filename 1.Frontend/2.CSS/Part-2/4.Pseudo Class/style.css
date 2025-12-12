@@ -1,0 +1,122 @@
+ 
+ /* Pseudo Class:
+
+    - A pseudo-class is used to define a special state of an element.
+
+    - For example, it can be used to:
+    
+        - Style an element when a user mouses over it. 
+
+        - Style visited and unvisited links differently.
+
+        - Style an element when it gets focus.
+
+    ex: 
+
+    :hover - used to select elements when you mouse over them.
+
+    :active - used to select and style the active link.
+
+    :focus - used to select elements when they get focus.
+
+    :first-child - used to select the first child of an element.
+
+    :nth-child(n) - used to select the nth child of an element.
+
+    :checked - used to select radio buttons and checkboxes that are checked.
+
+    - Pseudo-classes are preceded by a colon (:).
+ 
+
+ */
+
+
+
+
+ /* :hover - used to select elements when you mouse over them. */
+ button:hover {
+    background-color: rgb(78, 76, 76);
+    color: white;
+} 
+
+h3:hover {
+    text-decoration: overline;
+}
+
+
+
+
+
+
+/* :active - used to select and style the active link. 
+
+- it apply when we click on the button.
+
+*/
+button:active {
+    background-color: rgb(223, 16, 223);
+}
+
+p:active {
+    font-weight: bold;
+    color: green;
+}
+
+
+
+
+
+
+
+
+
+/* :checked - used to select radio buttons and checkboxes that are checked.
+
+- Here we are changing the color of the label when the radio button is checked and here we use the adjacent sibling combinator (+) to select the label that is next to the checked radio button.
+
+ */
+input[type="radio"]:checked + label {
+    color: red;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* nth-of-type(n) - used to select the nth child of an element.
+
+ex:
+
+ - If we have five elements and we want to change the color of every odd element then we can use the nth-of-type(n) pseudo-class.
+
+ex:
+ - Here we want to change 2nd div instead of post[post is our class] background color to light blue.
+
+ */ 
+
+ div:nth-of-type(2) {
+    background-color: lightblue;
+ }
+
+ /* ex: if we do this - div:nth-of-type(2n) then it will change the background color of every 2nd div frpm top.
+
+  div:nth-of-type(2n) {
+    background-color: lightblue;
+ }
+
+ ex: if we do this - div:nth-of-type(1n) then it will change the background color of every div frpm top.
+ 
+ */
+
+ 

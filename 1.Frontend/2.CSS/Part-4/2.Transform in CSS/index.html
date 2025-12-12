@@ -1,0 +1,242 @@
+
+<!--   CSS Transitions:
+
+- Transition enable you to define the transition between two states of an element.
+
+   🎬 **Transition (Smooth Animation Between States)** 🎬  
+
+   🔹 `transition` makes property changes (like color, size, opacity) **smooth**.   
+
+   🔹 Without transition, changes happen instantly.  
+
+   🔹 You can control **which property**, **duration**, **timing**, and **delay**.  
+
+   Example:  
+
+
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+    transition: background-color 0.5s ease, transform 0.5s ease; 
+    /* Smooth color change and movement over 0.5 seconds */
+}
+
+.box:hover {
+    background-color: red;     /* Color
+
+ 
+
+
+
+
+
+   * Transition Shorthand:
+   property name | duration | timing-function | delay
+
+
+   transition: margin-top   2s  ease-in-out   0.2s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   New Topic: CSS Transform:
+
+   /*  
+   🔄 **CSS Transform (Modify Element’s Shape & Position)** 🔄  
+
+   🔹 `transform` lets you **move, rotate, scale, or skew** an element. 
+    
+   🔹 It doesn’t affect surrounding elements, only the selected one.  
+
+   ✅ **Common Transform Functions:**  
+   - `translate(x, y)` → Move the element.  
+   - `rotate(deg)` → Rotate the element.  
+   - `scale(x, y)` → Resize the element.  
+   - `skew(x, y)` → Tilt the element.  
+
+   Example:  
+*/
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    transition: transform 0.5s ease;
+}
+
+.box:hover {
+    transform: rotate(45deg) scale(1.2) translate(20px, 10px);
+    /* Rotates 45°, grows 1.2x, and moves slightly */
+}
+
+
+
+
+(i) Rotate:
+
+ transform: rotate(45deg)
+
+    - The mean of Rotate Property is to rotate an element clockwise or counterclockwise by a specified angle in degrees.
+
+    - The value of Rotate Property is an angle, where positive values rotate the element clockwise, and negative values rotate it counterclockwise.
+
+
+
+(ii) Scale:
+
+ transform: scale(1.5) /* 1.5 times bigger */
+ transform: scale(0.5) /* 0.5 times smaller */
+
+ - The mean of Scale Property is to increase or decrease the size of an element in X(horizontal) and Y(vertical) directions.
+
+ - The value of Scale Property is a number, where 1 is the original size, 0.5 is half the size, and 2 is twice the size.
+
+  transform: scale(0.5, 1.5); /* x-axis, y-axis */
+
+    /* transform: scaleX(0.5); */
+    /* transform: scaleY(1.5); */
+
+
+
+
+
+
+(iii) Translate:
+
+ transform: translate(50px, 100px)
+
+ - The mean of Translate Property is to move an element from its current position along the X(horizontal) and Y(vertical) axes.
+
+ - The value of Translate Property is a pair of numbers, where the first number is the horizontal distance, and the second number is the vertical distance.
+
+ - Positive values move the element right and down, while negative values move it left and up.
+
+    Ex:
+    transform: translate(50px, 100px) /* Move 50px right and 100px down */
+
+    transform: translate(-50px, -100px) /* Move 50px left and 100px up */
+
+    transform: translateX(50px) /* Move 50px right */
+    transform: translateY(100px) /* Move 100px down */
+
+
+
+
+
+
+
+(iv) Skew:
+
+    transform: skew(30deg, 20deg)
+    
+    - The mean of Skew Property is to tilt an element along the X(horizontal) and Y(vertical) axes.
+    
+    - The value of Skew Property is a pair of angles, where the first angle is the horizontal tilt, and the second angle is the vertical tilt.
+    
+    - Positive values tilt the element to the right and down, while negative values tilt it to the left and up.
+    
+        Ex:
+        transform: skew(30deg, 20deg) /* Tilt 30° right and 20° down */
+    
+        transform: skew(-30deg, -20deg) /* Tilt 30° left and 20° up */
+    
+        transform: skewX(30deg) /* Tilt 30° right */
+        transform: skewY(20deg) /* Tilt 20° down */
+   
+
+    
+
+
+
+
+
+*  We use All four Properties on Single element:
+
+        transform: rotate(45deg) scale(1.2) translate(20px, 10px) skew(30deg, 20deg);
+
+        - The mean of Rotate Property is to rotate an element clockwise or counterclockwise by a specified angle in degrees.
+
+        - The mean of Scale Property is to increase or decrease the size of an element in X(horizontal) and Y(vertical) directions.
+
+        - The mean of Translate Property is to move an element from its current position along the X(horizontal) and Y(vertical) axes.
+
+
+        - The mean of Skew Property is to tilt an element along the X(horizontal) and Y(vertical) axes.
+
+
+
+
+
+
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ex:1
+    <div id="box"></div> -->
+
+
+
+
+
+
+
+    <!-- Ex:1 -->
+     <section>
+        <div id="one">1</div>
+        <div id="two">2</div>
+        <div id="three">3</div>
+        <div id="four">4</div>
+        <div id="five">5</div>
+     </section>
+    
+</body>
+</html>

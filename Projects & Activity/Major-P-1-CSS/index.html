@@ -1,0 +1,264 @@
+<!-- ॐ श्री गुरुदेव दत्त।।  -->
+
+<!-- we can use <div> because if we need to [show every element in a next line] because [<div> is block element] [<div> means we create a type of box] -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./assets/logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="main">
+
+        <!-- SideBar -->
+        <div class="sidebar">
+            <!-- box-1 of sidebar -->
+            <div class="nav">
+                <!-- div for Home -->
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <!-- div for search -->
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+
+            <!-- box-2 of sidebar -->
+            <div class="library">
+
+                <!-- box-1 of Library -->
+                <!-- div for Your Library -->
+                <div class="options nav-option">
+                    <div class="lib-option">
+                        <img src="assets/library_icon.png" alt="">
+                        <a href="#">Your Library</a>
+                    </div>
+                    <!-- div for icons -->
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+
+
+                <div class="lib-box">
+                    <!--box-2 of Library -->
+                    <div class="box">
+                        <!-- p for box-p1 -->
+                        <p class="box-p1">Create your first playlist</p>
+                        <!-- p for box-p2 -->
+                        <p class="box-p2">It's easy, we'll help you</p>
+                        <button class="badge">Create Playlist</button>
+                    </div>
+
+                    <!--box-3 of Library-->
+                    <div class="box">
+                        <!-- p for box-p1 -->
+                        <p class="box-p1">Let's find some podcast to follow</p>
+                        <!-- p for box-p2 -->
+                        <p class="box-p2">We'll keep you update on new episods</p>
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+
+
+        <!-- Main-Content -->
+        <div class="main-content">
+
+            <div class="sticky-nav">
+                <!-- box-1 of main-content  -->
+                <div class="s nav-itemticky-nav-icons">
+                    <img src="assets/backward_icon (1).png" alt="">
+                    <img class="hide" src="assets/forward_icon.png" alt="">
+                </div>
+
+                <div class="sticky-nav-options">
+                    <button class="badge nav-item hide">Explore Premium</button>
+                    <button class="badge nav-item dark-badge"><i class="fa-regular fa-circle-down"
+                            style="margin-right: 5px"></i>Install app</button>
+                    <i class="fa-regular fa-user"></i>
+                </div>
+
+            </div>
+
+
+            <!-- box-2 of main-content  -->
+            <h2>Recently Played</h2>
+            <!-- box-1 -->
+            <div class="cards-container">
+
+                <div class="card">
+                    <img class="card-img" src="assets/card4img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+            </div>
+
+            <h2>Trending Now near you</h2>
+            <!-- box-1 -->
+            <div class="cards-container">
+
+                <div class="card">
+                    <img class="card-img" src="assets/card2img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+
+                <div class="card">
+                    <img class="card-img" src="assets/card3img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+
+                <div class="card">
+                    <img class="card-img" src="assets/card5img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+
+                <div class="card">
+                    <img class="card-img" src="assets/card6img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+
+                <div class="card">
+                    <img class="card-img" src="assets/card2img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+
+                <div class="card">
+                    <img class="card-img" src="assets/card3img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+
+                <div class="card">
+                    <img class="card-img" src="assets/card4img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+            </div>
+
+            <h2>Featured Charts</h2>
+            <div class="cards-container">
+
+                <div class="card">
+                    <img class="card-img" src="assets/card1img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+            </div>
+            <div class="cards-container">
+
+                <div class="card">
+                    <img class="card-img" src="assets/card3img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+            </div>
+            <div class="cards-container">
+
+                <div class="card">
+                    <img class="card-img" src="assets/card5img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+            </div>
+            <div class="cards-container">
+
+                <div class="card">
+                    <img class="card-img" src="assets/card2img.jpeg" alt="">
+                    <p class="card-title">Top 50 - Global</p>
+                    <p class="card-info">Your daliy updates of the most played...</p>
+                </div>
+            </div>
+
+
+            <!-- Footer -->
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+
+        </div>
+
+
+        <!-- our music-player can divided into 3 parts or 3 boxes -->
+        <div class="music-player">
+            <!-- box1 -->
+             <div class="album">
+                <div class="song-name">
+                    <img src="assests-Hw/album_picture.jpeg" alt="">
+                    <span><p>Daylight</p>
+                    <p>David Kushner</p></span>
+                    <div class="alicon">
+                        <img src="assests-Hw/album_icon1.png" alt="">
+                        <img src="assests-Hw/album_icon2.png" alt="">
+                    </div>  
+                </div>
+
+             </div>
+
+            <!-- box2 -->
+             <div class="player">
+                <div class="player-controls">
+                    <img class="player-ctrl-icon" src="assets/player_icon1.png" alt="">
+                    <img class="player-ctrl-icon" src="assets/player_icon2.png" alt="">
+                    <img class="player-ctrl-icon" src="assets/player_icon3.png" alt="" style="opacity: 1; height: 2rem;">
+                    <img class="player-ctrl-icon" src="assets/player_icon4.png" alt="">
+                    <img class="player-ctrl-icon" src="assets/player_icon5.png" alt="">
+                </div>
+
+                <div class="playback-bar">
+                    <span class="current-time">00:00</span>
+                    <input type="range" min="0" max="100" class="progress-bar" step="1">
+                    <span class="total-time">3:33</span>
+                </div>
+             </div>
+
+            <!-- box3 -->
+            <div class="controls">
+                <div class="control-i">
+                    <img src="assests-Hw/controls_icon1.png" alt="" style="height: 2.25rem;">
+                    <img src="assests-Hw/controld_icon2.png" alt="" style="height: 2.25rem;">
+                    <img src="assests-Hw/controls_icon2.png" alt="">
+                    <img src="assests-Hw/controls_icon3.png" alt="">
+                    <img src="assests-Hw/controls_icon4.png" alt="">
+                    <img src="assests-Hw/controls_icon5.png" alt="" style="height: 2.25rem;">
+                    <input type="range" min="0" max="100" class="line-bar" step="1">
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+</body>
+
+</html>

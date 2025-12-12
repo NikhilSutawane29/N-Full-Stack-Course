@@ -1,0 +1,37 @@
+ 
+ /* Pseudo Elements: 
+
+    - A keyword added to a selector that lets you style a specific part of the selected element(s).
+
+    - It can be used to style the first letter or line of an element, the first line of a paragraph, or the first child of an element.
+
+
+
+    ex:  
+
+    ::first-letter - style the first letter of the text in an element.
+
+    ::first-line - style the first line of text in an element.
+
+    ::before - insert content before the content of an element.
+
+    ::after - insert content after the content of an element.
+
+    ::selection - style the portion of an element that is selected by a user.
+ 
+ */
+
+
+
+ /* ex: */
+ h1::first-letter {
+    color: green;
+ }
+
+ p::first-line {
+    color: blueviolet;
+ }
+
+ p::selection {
+    background-color: rgb(219, 219, 15);
+ }

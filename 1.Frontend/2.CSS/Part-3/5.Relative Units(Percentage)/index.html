@@ -1,0 +1,249 @@
+<!-- 
+
+  Percentage(%) : 
+
+  - It is often used to define a size as relative to an element's parent object.
+
+
+  Percentage (%): A relative unit that depends on the size of the parent element.
+
+  - 100% = Full size of the parent's dimension (width, height, etc.).
+
+  - Commonly used for responsive layouts.
+
+  Example:
+
+  - width: 50%; => Half of the parent's width.
+
+  - height: 100%; => Full height of the parent.
+
+  - margin: 10%; => 10% of the parent's width (even for top/bottom margins).
+
+
+
+
+
+
+
+
+
+  Ex: <div> - (parent)
+
+        <div></div> - (child)
+    
+    </div>
+
+    - We want to set the property of child element in the relation of our parent element. - here we Percentage
+    
+    - width: 33.33% - relative to the parent.
+
+    - margin-left: 50% - relative to the parent size.
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Em & Rem units :
+
+     Em -  Relative to  -  Font-size of the parent, in the case of typographical properties(Text related properties) like font-size, and font size of the element itself, in the case of other properties like width.
+
+
+
+
+
+
+     
+  em and rem: Relative units used for scalable and responsive designs.
+
+  em:
+  - Relative to the font size of the element itself or its parent.
+
+  - 1em = current font size of the element.
+
+  - If used for properties like padding/margin, it scales with the element's font size.
+
+
+  rem:
+  - Relative to the font size of the root element (html).
+
+  - 1rem = font size of the root element (default is 16px in most browsers).
+
+  - Consistent across the entire document, unaffected by parent elements.
+
+  Example:
+  - font-size: 1.5em; => 1.5 times the current font size.
+
+  - padding: 2rem; => 2 times the root font size.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Drawback of Em:
+
+    - Snowball effect in nested elements.
+    - means it can increase size relative to each elements.
+
+
+
+
+
+
+
+
+
+
+
+
+
+    New: Rem
+
+    - To avoid Snowball effect - we used Rem
+     
+    - Relative to - Font-size of the root element.
+
+    - Ex: For an HTML document, the root element is <html>. So, rem will work according to that. Here, font-size is changing based on <html>, not <section>.
+
+
+
+
+
+  -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Units in CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <!-- Ex:1 - here h1's parent is whole body -->
+    <!-- <h1>Heading</h1>  -->
+
+
+
+
+
+    <!-- Ex:2 -->
+    <!-- <div id="outer">
+
+        <div id="inner">
+
+        </div>
+
+     </div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Em units: -->
+    <!-- Ex:3 -->
+    <!-- <div id="outer">
+        This is Outer
+
+        <div id="inner">
+            This is Inner
+        </div>
+
+     </div>  -->
+
+
+
+
+
+     
+    <!-- Ex:4 -->
+    <!-- <button>Click me</button> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Ex:5 -  Drawback of Em: -->
+    <section>
+        Section
+
+        <!-- Nested dic's -->
+        <div>
+            div1
+            <div>
+                div2
+                <div>
+                    div3
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>

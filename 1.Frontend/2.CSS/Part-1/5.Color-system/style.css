@@ -1,0 +1,64 @@
+
+    h2 {
+        color: teal;
+    }
+
+    
+
+
+
+
+
+    /* rgb(0, 0, 0) */
+    h3 {
+        color: rgb(255, 0, 0);   /* red */
+        color: rgb(0, 255, 0);   /* green */
+        color: rgb(0, 0, 255);   /* blue */
+    }
+
+
+
+
+    
+
+    /* Mixing of colors in rgb() */
+
+    h4 {
+        color: rgb(255, 0, 0);   /* red */
+        color: rgb(0, 255, 0);   /* green */
+        color: rgb(0, 0, 255);   /* blue */
+        color: rgb(255, 255, 0);   /* yellow */
+        color: rgb(255, 0, 255);   /* magenta */
+        color: rgb(0, 255, 255);   /* cyan */
+        color: rgb(255, 255, 255);   /* white */
+        color: rgb(0, 0, 0);   /* black */
+    }
+
+
+
+
+
+    /* Mixing of colors in rgb() */
+     h4 {
+        color: rgb(120, 0, 120);
+     }
+
+
+
+
+
+
+
+
+
+
+
+
+     /* Hexadecimal color : */
+     h5 {
+        color: #000000;   /* black */
+        color: #ff0000;   /* red */
+        color: #00ff00;   /* green */
+        color: #0000ff;   /* blue */
+        color: #ffff00;   /* yellow */
+     }

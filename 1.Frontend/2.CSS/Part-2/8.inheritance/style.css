@@ -1,0 +1,68 @@
+ 
+ /* Inheritance */
+
+
+ /* ex: 
+ div {
+    background-color: cornflowerblue;
+ }
+
+ /* here p can inherit div's property,  ul can inherit p's property, and li can inherit ul's property  
+
+
+ p {
+    background-color: yellow;
+ }  
+ 
+ */
+
+
+
+
+
+
+
+
+ /* ex: */
+
+ div {
+    background-color: cornflowerblue;
+ }
+
+ form {
+    background-color: rebeccapurple;
+ }
+
+
+
+
+
+
+ /* input can inherit its parent properties */
+ input {
+    background-color: inherit;
+ }
+
+/* button can inherit its parent properties */
+button {
+    background-color: inherit;
+ }
+
+
+
+ 
+
+
+ /* p can inherit div's property,  ul can inherit p's property, and li can inherit ul's property   */
+ p {
+    background-color: yellow;
+ }
+
+ ul {
+    background-color: inherit;
+ }
+
+ li {
+    background-color: inherit;
+}
+

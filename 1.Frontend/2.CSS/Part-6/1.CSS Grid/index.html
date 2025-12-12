@@ -1,0 +1,402 @@
+
+<!-- Note:  display: grid - is a block level element. 
+
+* But if we want to make it inline then we can use display: inline-grid;
+
+-->
+
+
+<!-- CSS Grid:-
+ 
+   - Setting a container's display to grid will
+   make all direct children grid items.
+
+   - Here we give Grid property to the parent
+   
+   ex:
+
+    <div>
+
+        <h1>Hey There</h1>
+
+        <div> <h1>Hello</h1> </div>
+
+    </div>
+
+    - In the above example, here our Grid container is div and the Grid items are div only and not h1 because h1 is not a direct child of the Grid container div.
+
+    - So, i can only give Grid property to the parent container div and not to the child elements h1 and div.
+
+
+
+    - Grid is a two-dimensional layout system, meaning it can handle both columns and rows, unlike flexbox which is largely a one-dimensional system.
+
+    - Grid is a very powerful layout tool that allows us to create complex layouts with ease.
+
+
+
+
+
+
+
+
+
+
+
+
+    Grid Model:- 
+
+        - When grid layout can create in 2D form with help of line of rows and columns.
+
+        - Grid model is a system of rows and columns that intersect to form a grid of cells[box] - these cells can be used to layout elements in a 2D grid.
+
+        - The intersection of a row and column is called a [grid line] - these are the lines that form the grid.    
+
+        - The space between two adjacent [grid lines] is called a grid track - either a row or a column.
+
+        ex: 
+         
+          - Track - 3 track means we have 4 lines - here no. of lines are always plus 1 brecause track is the space between two lines.
+
+
+
+          
+
+
+
+
+
+
+    [1] Grid Template:
+
+        - They define the lines and tracks sizing of the grid.
+
+        - The grid-template-columns and grid-template-rows properties define the number of columns and rows in the grid, as well as their size.
+
+        - The grid-template property is a shorthand property that combines grid-template-rows and grid-template-columns into a single property.
+
+        ex:
+
+            .container {
+                display: grid;
+                grid-template-columns: 100px 100px 100px;
+                grid-template-rows: 100px 100px 100px;
+            }
+
+            - Here we have 3 columns and 3 rows of 100px each - here 100px is space between two lines.
+
+            - The grid-template-columns and grid-template-rows properties can also accept other values like percentages, fr units, auto, etc.
+
+            - The grid-template property can be used to define both columns and rows in a single property
+
+
+            ex: 
+
+            - grid-template: auto; - here auto means it will take the space as per the content.
+
+            - grid-template-columns: auto - one time auto means i have only one column and it can divide all width equally.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    [2] Grid Template(repeat): 
+
+        - Repeat is used to divide all aviailable space equally.
+
+        - The repeat() function is used to repeat a pattern a specified number of times.
+
+        - The repeat() function can be used with grid-template-columns and grid-template-rows properties.
+
+        - The repeat() function takes two arguments - the number of times to repeat the pattern and the pattern itself.
+
+        ex:
+
+            .container {
+                display: grid;
+                grid-template-columns: repeat(3, 100px);
+            }
+
+            - Here we have 3 columns of 100px each - here 100px is space between two lines.
+
+            - The repeat() function can also be used with other values like percentages, fr units, auto, etc.
+
+            - The repeat() function can be used to define both columns and rows in a single property.
+
+            - The repeat() function can also be used with the grid-template property.
+
+
+
+            grid-templates-rows: repeat(count, 1fr) - here 1fr means - 1fraction of the available space  &  count - means how many times we want to repeat the pattern.
+
+            ex:
+
+            .container {
+                display: grid;
+                grid-template-rows: repeat(3, 1fr);
+            }
+
+            - Here we have 3 rows of 1fr each - here 1fr means 1fraction of the available space.
+
+
+
+
+            ex:
+
+            grid-template-rows: 1fr 1fr 1fr - this is same as repeat(3, 1fr);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    [3] Grid Gaps:
+
+        - They define the gaps between the lines and tracks of the grid.
+
+        - The grid-column-gap and grid-row-gap properties define the size of the gaps between the columns and rows of the grid.
+
+        /* row-gap: 10px;
+        column-gap: 10px; */
+
+
+        /* shorthand: */
+        grid-gap: 10px 20px;
+        /* 10px for row-gap and 20px for column-gap */
+
+
+        grid-gap: 10px;
+        /* 10px for both row-gap and column-gap */
+   
+
+
+
+
+
+
+
+
+
+
+    [4] Grid Columns:
+
+        - Defines an item's starting & ending position inside the column.
+
+        ex:
+
+         - grid-column-start: line_number;
+         - grid-column-end: line_number;
+
+
+         * shorthand:
+         - grid-column: start_line / end_line;
+
+
+         * grid-column: start_col/ span number; - here span number means how many columns we want to cover.
+
+
+         ex:
+
+        /* grid-column-start: 1; means it will start from 1st column */
+
+        /* grid-column-end: 3; means it will end at 3rd column */
+
+        grid-column: 1/3; /* it means it will start from 1st column and end at 3rd column */ 
+
+
+        grid-column: 1/3; /* it means it will start from 1st column and span 3 columns */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        [5] Grid Rows:
+
+            - Defines an item's starting & ending position inside the row.
+
+            ex:
+
+            - grid-row-start: line_number;
+            - grid-row-end: line_number;
+
+
+            * shorthand:
+            - grid-row: start_line / end_line;
+            - grid-row: start_row / span number; - here span number means how many rows we want to cover.
+
+            ex:
+
+            /* grid-row-start: 1; means it will start from 1st row */
+
+            /* grid-row-end: 3; means it will end at 3rd row */
+
+
+            grid-row: 1/3; /* it means it will start from 1st row and end at 3rd row */
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+        [6] Grid common Properties:
+
+        * For Horizontal:
+
+        - justify-items: start | end | center | stretch;  - For container
+
+        - justify-self: start | end | center | stretch; - For item
+
+
+        * For Vertical:
+        - align-items: start | end | center | stretch; - For container
+
+        - align-self: start | end | center | stretch; - For item
+
+
+
+        * For Both:
+        - place-items: start | end | center | stretch; - For container
+
+        - place-self: start | end | center | stretch; - For item
+
+
+
+
+
+
+        - justify-items: start; - it will align the item to the start of the grid.
+
+        - justify-items: end; - it will align the item to the end of the grid.
+
+        - justify-items: center; - it will align the item to the center of the grid.
+
+        - justify-items: stretch; - it will stretch the item to fill the whole grid.
+
+        - justify-items: stretch; - it will stretch the item to fill the whole grid.
+
+
+
+
+
+
+        - align-items: start; - it will align the item to the start of the grid.
+
+        - align-items: end; - it will align the item to the end of the grid.
+
+        - align-items: center; - it will align the item to the center of the grid.
+
+        - align-items: stretch; - it will stretch the item to fill the whole grid.
+
+
+
+
+
+
+        - place-items: start; - it will align the item to the start of the grid.
+
+        - place-items: end; - it will align the item to the end of the grid.
+
+        - place-items: center; - it will align the item to the center of the grid.
+
+        - place-items: stretch; - it will stretch the item to fill the whole grid.
+
+
+
+        
+
+
+
+    
+
+
+
+
+
+            
+
+
+
+            
+
+
+
+
+-->
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Grid Playground</h1>
+
+    <div class="container">
+
+        <div class="item one">1</div>
+        <div class="item two">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+
+    </div>
+
+</body>
+
+</html>

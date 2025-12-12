@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Form Elements: 
+
+     (1) PlaceHolder:
+        <input type="text" placeholder="Enter Name">
+      -->
+
+    <form action="">
+
+        Username
+        <input type="text" placeholder="Enter Username">
+        <br>
+        Password
+        <input type="password" placeholder="Enter Password">
+
+
+
+
+
+        <!-- Form Elements: 
+
+     (2) Lables: lable element represents a caption for an item in a user interface:
+      -->
+
+        <!-- Ex:1 - Connection Between text and Input:   -->
+        <label>
+            Username:
+            <input type="text" placeholder="Enter Username">
+        </label>
+        <!-- means Username can link with input - when we click on [Username(text)] cursor can points on the [input]-->
+
+
+
+
+
+        <!-- Ex:2  We can link lable through [id] -->
+        <label for="username">Enter your username:</label>
+        <input type="text" id="username" placeholder="Enter Username">
+
+
+
+
+
+
+        <!-- Ex:3 Remove <br> -->
+        <form action="/action">
+            <div>
+                <label for="username">Enter your username:</label>
+                <input type="text" id="username" placeholder="Enter Username">
+            </div>
+
+            <div>
+                <label for="pass">Enter your Password:</label>
+                <input type="password" id="pass" placeholder="Enter password">
+            </div>
+        </form>
+
+
+
+
+    </form>
+</body>
+
+</html>

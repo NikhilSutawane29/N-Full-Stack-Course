@@ -1,0 +1,93 @@
+ 
+<!-- Box Shadow - It adds shadow effects around an element's frame. 
+
+ - box-shadow: h-shadow v-shadow blur spread color inset;
+ 
+    - h-shadow: Required. The horizontal offset of the shadow. A positive value puts the shadow on the right side of the box, a negative value puts the shadow on the left side of the box.
+    
+    - v-shadow: Required. The vertical offset of the shadow. A positive value puts the shadow below the box, a negative value puts the shadow above the box.
+
+    - blur: Optional. The blur radius. The higher the number, the more blurred the shadow will be.
+
+    - spread: Optional. The spread radius. A positive value increases the size of the shadow, a negative value decreases the size of the shadow.
+
+    - color: Optional. The color of the shadow. The default value is the text color. Look at CSS Color Values for a complete list of possible color values.
+
+
+    - inset: Optional. Changes the shadow from an outer shadow (outset) to an inner shadow.
+
+    Ex: 
+    
+        box-shadow: 2px 2px 10px green;
+
+        - In this example, the shadow is 2px to the right of the box, 2px below the box, and has a blur radius of 10px. The color of the shadow is green.
+
+
+ 
+
+
+
+
+    New Topic: Multiple Shadows:-
+
+    - box-shadow: h-shadow v-shadow blur spread color inset, h-shadow v-shadow blur spread color inset, ... ;
+
+    Ex: 
+
+        box-shadow: 2px 2px 10px green, -2px -2px 10px red;
+
+        - In this example, the box has two shadows: one green shadow 2px to the right and 2px below the box, and one red shadow 2px to the left and 2px above the box. Both shadows have a blur radius of 10px.
+
+
+
+
+
+
+
+
+    New Topic: Background image:-
+
+    - Lets you add an image to the background of an element. By default, the image is repeated so it covers the entire element. The background image for a page can be set like this:
+
+    - background-image: url("paper.gif");
+
+    - The background image for a page can be set in the body tag like this:
+
+    - body {
+        background-image: url("paper.gif");
+    }
+
+
+
+
+    * background-size: cover; - This property specifies that the background image should be scaled to be as small as possible while ensuring both its dimensions are greater than or equal to the corresponding dimensions of the background positioning area.  
+
+    * background-size: contain; - This property specifies that the background image should be scaled to be as large as possible while ensuring both its dimensions are less than or equal to the corresponding dimensions of the background positioning area.
+
+    * background-size: 100px 50px; - This property specifies the size of the background images. The first value sets the width, the second value sets the height. If only one value is given, the second is set to "auto".
+
+    * background-size: auto; - This property specifies that the background image should be scaled to maintain its original proportions.
+    
+
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ex:1 -->
+    <!-- <div>Box</div> -->
+
+
+    <!-- Ex:2 -->
+     <div>My Box</div>
+    
+</body>
+</html>

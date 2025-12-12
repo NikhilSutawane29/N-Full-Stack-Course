@@ -1,0 +1,207 @@
+
+<!-- CSS: Cascading Stylesheets 
+
+ - What is cascade in CSS?
+    - The CSS cascade algorithm's job to select CSS declarations in order to determine the correct values for CSS properties.
+
+
+
+- What is Specificity in CSS?
+    - Specificity is a weight that is applied to a given CSS declaration, determined by the number of each selector type in the matching selector. When multiple declarations have equal specificity, the last declaration found in the CSS is applied to the element.
+
+    - Specificity is calculated by three parts:
+        - IDs
+        - Classes, attributes, and pseudo-classes
+        - Elements and pseudo-elements
+
+    - Means ID has more specificity than class, class has more specificity than element.
+
+    - id > class > element.
+
+
+
+    ex: 
+        - #id { color: red; }
+        - .class { color: blue; }
+        - p { color: green; }
+
+        - <p id="id" class="class">Hello World</p>
+
+        - In this case, the color of the text will be red because the id has more specificity than class and element
+
+
+    ex:
+    h2 {
+         background-color: red;
+    }  
+
+    - Here in this example No id, No [class, attribute & pseudo-class] and here only 1 element(h2) and No pseudo element, so the specificity is 0,0,1. = 1 - this is Low Specificity because element has low specificity and here only 1 element so the specificity is 1.
+
+
+    ex:
+    .myClass:hover {
+        color: blue;
+    }
+
+    - Here in this example No id, but here 1 class(.myClass),  No attribute selector & 1 pseudo-class(hover) and 0 [element & pseudo-element] so the specificity is 0,2,0. = 20 - this CSS property is 20 times stronger than the previous example because here class has more specificity than element. 
+
+
+
+
+    Note : If you can use more Selector as compared to less selector then the more selector will be more specific.
+
+    - If my specificity is same then the last selector will be applied.
+ 
+ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!-- New Topic:
+
+    Inline Specificity:
+
+        - Inline styles are more specific than IDs, classes, or elements.
+  
+ 
+ 
+ -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CSS Chapter2</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+
+    <body>
+        <header>
+            <h1>Quora
+                <button id="login">Log in</button>
+                <button id="signup">Sign up</button>
+            </h1>
+            <div>
+                <input type="text" placeholder="username">
+                <input type="password" placeholder="password">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/home">Home</a></li>
+                    <li><a href="/following">Following</a></li>
+                    <li><a href="/answer">Answer</a></li>
+                    <li><a href="/spaces">Spaces</a></li>
+                </ul>
+            </nav>
+            <hr>
+        </header>
+        <main>
+
+            <div>
+                <p class="post">
+                    Adam &nbsp;&nbsp;
+                    <a class="follow" href="/adam">Follow /abc</a></span>
+                </p>
+                <h3>What is the highest salary for a spacex engineer?</h3>
+                <span>
+                    <button class="upvote">+upvote</button>
+                    <button>answer</button>
+                </span>
+                <hr />
+            </div>
+
+
+            <div>
+                <p class="post">
+                    Bob &nbsp;&nbsp;
+                    <a class="follow" href="/bob">Follow xyz</a>
+                </p>
+                <h3>What is the syllabus for JEE 2024?</h3>
+                <span>
+                    <button class="upvote">+upvote</button>
+                    <button>answer</button>
+                </span>
+                <hr />
+            </div>
+
+
+            <div>
+                <p class="post">
+                    Catlyn &nbsp;&nbsp;&nbsp;&nbsp;
+                    <a class="follow" href="/catlyn">Follow pqr</a>
+                </p>
+                <h3>Why is the sky blue?</h3>
+                <span>
+                    <button class="upvote">+upvote</button>
+                    <button>answer</button>
+                </span>
+                <hr />
+            </div>
+
+
+            <div>
+                <p class="post">
+                    Dan &nbsp;&nbsp;&nbsp;&nbsp;
+                    <a class="follow" href="/dan">Follow pqr</a>
+                </p>
+                <h3>Why is the sky blue?</h3>
+                <span>
+                    <button class="upvote">+upvote</button>
+                    <button>answer</button>
+                </span>
+                <hr />
+            </div>
+        </main>
+
+        <div id="myId">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis vero consequatur ex dolores,
+                recusandae voluptatem tempora maxime voluptatum similique vel laboriosam earum alias incidunt nulla
+                magni commodi eum illum. Accusantium, sit? Culpa, minima aperiam.</p>
+        </div>
+
+
+        <div>
+            <input type="radio" id="yes" name="agreement">
+            <label for="yes">Yes</label>
+
+            <input type="radio" id="no" name="agreement">
+            <label for="no">No</label>
+        </div>
+
+
+
+    </body>
+
+    </html>
+
+</body>
+
+</html>

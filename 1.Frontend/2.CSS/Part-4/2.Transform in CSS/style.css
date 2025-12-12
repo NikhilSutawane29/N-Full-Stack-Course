@@ -1,0 +1,116 @@
+
+#box {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    margin-top: 10px;
+
+    /* The shorthand to create a div in center  */
+    margin: 0 auto;
+
+
+/* 
+    we want to change our color within 1second(duration) when we hover:
+    transition-duration: 1s;  */
+
+
+    /* transition delay: means it can take 1s gap then it changes it form:
+    transition-delay: 1s; */
+
+
+    /* For smooth transation: */
+    transition: margin-top 2s ease-in-out 0.2s;
+
+
+}
+
+#box:hover {
+    background-color: blueviolet;
+    border-radius: 50%;
+    margin-top: 400px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Ex:1 */
+section {
+    margin-top: 100px;
+}
+
+div {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: cadetblue;
+    border: 2px solid black;
+    margin: 10px auto;
+}
+
+div:nth-of-type(2n) {
+    background-color: orange;
+}
+
+div:nth-of-type(3n) {
+    background-color: rgb(15, 168, 238);
+}
+
+
+
+
+/* Transform: */
+
+#one {
+    /* transform: rotate(-45deg); */
+    transform: rotate(45deg);
+}
+
+#two {
+
+    /* Scale: */
+    /* transform: scale(0.5); */
+    /* transform: scale(1.5); */
+
+    transform: scale(0.5, 1.5); /* x-axis, y-axis */
+
+    /* transform: scaleX(0.5); */
+    /* transform: scaleY(1.5); */
+
+}
+
+
+#three {
+    /* Translate */
+    /* transform: translate(100px, 100px); */
+    /* transform: translateX(100px); */
+    /* transform: translateY(100px); */
+
+}
+
+
+#four {
+    /* Skew */
+    /* transform: skew(30deg, 30deg); */
+    /* transform: skewX(30deg); */
+    /* transform: skewY(30deg); */
+
+}
+
+
+
+
+/* We use All four Properties on Single element  */
+#five {
+    transform: rotate(30deg) translateX(150px) scale(1.5) skew(30deg, 30deg);
+}

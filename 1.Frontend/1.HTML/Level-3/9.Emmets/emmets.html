@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eemmets</title>
+</head>
+
+<body>
+
+    <!--    Child: (>)     -->
+
+    <!-- 
+     Parent-child relation : we doing Nested coding here like - 
+    -->
+    <main> <!-- parent -->
+        <p> <!-- <ul>'s parent element -->
+        <ul> <!-- <li>'s parent element -->
+            <li></li> <!-- child -->
+        </ul>
+        </p>
+    </main>
+    <!-- this form is called Nesting -->
+
+
+
+    <!-- 
+    Ex: we want outside <p> tag and inside <div> tag - we write this     (p > div)     emmet and click enter - means <p> is parent and <div> is our child element.
+    -->
+    <p>
+    <div></div>
+    </p>
+
+
+
+    <!-- 
+    Ex:     (nav > ul > li)    - means nav is parent of ul chils and ul is parent of li child
+     -->
+    <nav>
+        <ul>
+            <li></li>
+        </ul>
+    </nav>
+
+
+
+
+
+
+
+
+
+
+    <!--    Sibling: (+)   -->
+
+    <!-- 
+    Sibling means (bhai ya behen), children of same parent, or comes at same level.
+    -->
+
+    <!-- 
+    Ex: here <div> and <image> childes comes from <p>(parent), so <div> and <image> is our Siblings.
+    -->
+    <p>
+        <div></div>
+        <img src="" alt="">
+    </p>
+
+
+
+
+    <!--
+     Ex: If we want <p> tag's two child we us ethis emmet (p > div + img).
+    -->
+    <p>
+        <idv></idv>
+        <img src="" alt="">
+    </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--    Multiplication: (*)    -->
+    <!-- 
+    - If we want to generate one element many times like -  
+    -->
+
+    <!-- Ex: we wnat to generate <li>(Siblings) for 5 times inside <ul> parent.
+
+    we use this Emmet (ul > li * 5).
+    -->
+
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+
+
+
+</body>
+
+</html>

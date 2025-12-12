@@ -1,0 +1,58 @@
+ 
+
+/* we must know id > class > element  */
+
+ /* Ex:1 */
+
+ h1 {
+    color: pink;
+ }
+
+ #greet {
+    color: yellow;
+ }
+
+ .myClass {
+    color: brown;
+ }
+
+/* here color is yellow because id is greater */
+
+
+
+
+
+/* Ex:2 */
+div p {
+    background-color: black;
+}
+
+.para {
+    background-color: royalblue;
+}
+
+p {
+    background-color: seagreen;
+}
+
+/* here background-color is yoyalblue because here we use class  */
+
+
+
+
+
+/* EX:3 */
+div.greetDiv .greet {
+    color: green;
+}
+
+.greetDiv p.greet {
+    color: blue
+}
+
+.greetDiv .greet {
+    color: red;
+}
+
+/* here color is blue because here we use class and element
+

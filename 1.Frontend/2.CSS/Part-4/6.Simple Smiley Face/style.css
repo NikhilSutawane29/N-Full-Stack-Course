@@ -1,0 +1,41 @@
+
+.face {
+    width: 400px;
+    height: 400px;
+    background-color: #ffa511;
+    border-radius: 50%;
+}
+
+.mouth {
+    width: 200px;
+    height: 75px;
+    background-color: brown;
+    border-radius: 0px 0px 50px 50px;
+
+    position: absolute; /* here we use absolute because we want to place the mouth in the center of the face */
+
+    top: 250px; /* here we left 50px from the top - after the mouth portion comes 50px down and we do center the mouth by using left: 100px */
+
+    left: 100px; /* here we left 100px because the mouth width is 200px and we want to center the mouth, so we move 100px from the left */
+}
+
+
+.left-eye, 
+.right-eye {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: black;
+    display: inline-block;
+
+    position: absolute; /* here we use absolute because we want to place the eyes in the center of the face */
+
+    top: 100px; /* here we left 100px from the top - after the eyes portion comes 100px down and we do center the eyes by using left: 50px */
+
+    left: 100px; /* here we left 100px because the eyes width is 50px and we want to center the eyes, so we move 50px from the left */
+}
+
+
+.right-eye {
+    left: 250px; /* here we left 250px because the eyes width is 50px and we want to center the eyes, so we move 50px from the left */
+}

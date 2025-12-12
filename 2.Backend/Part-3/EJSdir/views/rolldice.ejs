@@ -1,0 +1,19 @@
+<!-- Here we Remove <head></head> tag and shift into (head.ejs) file which is in views folder and we include here using this below following tags. -->
+
+<%- include("includes/head.ejs") %>
+
+<body>
+
+    <h1>Dice gave value : <%= diceVal %>
+    </h1>
+
+    <!-- we use JavaScript Conditional Statements like if,else,loops, etc.. -->
+    <% if (diceVal==6) { %>
+
+        <h2>Nice! Roll dice again.</h2>
+
+    <% } %>
+
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+
+div {
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: chartreuse;
+    margin: 5px;
+
+    display: inline;   /* here we create display: inline; because we want to to display [div element - Block element] 
+    => in a same line => so here margin[can only apply from left and right], padding, height, width cannot apply.  
+
+    - To solve these Problem we do:- 
+    */
+
+
+
+    /* IMP: */
+    display: inline-block;  /* after that all styling can apply on inline element => because here we say that => please convert my block into inline element and also apply its styling */
+
+}
+
+#thrid {
+    display: none;   /* our third div can be Hide */
+}

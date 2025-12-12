@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Element</title>
+</head>
+
+<body>
+
+    <!-- Button Element: -->
+
+    <!-- Ex:1 - <button>Submit</button>    when we click on button our data can be sent on to /server path.
+      -->
+
+    <form action="/server">
+
+        <div>
+            <label for="username">Username : </label>
+            <input type="text" placeholder="enter username" id="username">
+        </div>
+
+        <div>
+            <label for="password">Password : </label>
+            <input type="text" placeholder="enter password" id="password">
+        </div>
+
+        <div>
+            <label for="age">Enter Age : </label>
+            <input type="number" placeholder="enter your age" id="age">
+        </div>
+
+        <button>Submit</button>
+
+    </form>
+
+
+    <button>Hello</button> <!-- when we click button cannot submit because it can be outside the form -->
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+    <!-- Ex:2  Type attribute:
+
+    - <button type="submit">submit</button>  (it can submit data).
+
+    - <button type="button">do something</button>   (it cannot submit data because it can be defined as "button").
+
+    - <button type="reset">do something</button>    (it can reset data).  
+    
+    -->
+
+    <form action="/server">
+
+        <div>
+            <label for="username">Username : </label>
+            <input type="text" placeholder="enter username" id="username">
+        </div>
+
+        <div>
+            <label for="password">Password : </label>
+            <input type="text" placeholder="enter password" id="password">
+        </div>
+
+        <div>
+            <label for="age">Enter Age : </label>
+            <input type="number" placeholder="enter your age" id="age">
+        </div>
+
+        <button type="submit">type1</button>  <!-- it can submit data -->
+
+        <button type="button">hello</button>  <!-- it cannot submit data because it can be defined as "button"  -->
+
+        <button type="reset">type2</button>  <!-- it can reset data -->
+
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Ex:3 Button using Input:  -->
+
+    <!-- We can create button using Input Element like - 
+    
+    <input type="submit">  
+    - it can submit data and By default automatically show Submit on button without using Value Attribute.
+
+
+    <input type="button" value="click me">
+    - we use Value Attribute to display something on input button.
+
+    -->
+    <form action="/server">
+
+        <div>
+            <label for="username">Username : </label>
+            <input type="text" placeholder="enter username" id="username">
+        </div>
+
+        <div>
+            <label for="password">Password : </label>
+            <input type="text" placeholder="enter password" id="password">
+        </div>
+
+        <div>
+            <label for="age">Enter Age : </label>
+            <input type="number" placeholder="enter your age" id="age">
+        </div>
+
+        <input type="button" value="click me">
+
+        <input type="submit">
+
+    </form>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+ .container {
+    width: 600px;
+    height: 300px;
+    background-color: #c75d5d;
+    display: grid;
+
+
+    grid-template-rows: 100px 100px 100px;
+    /* 3 rows */
+    grid-template-columns: 100px 100px 100px 100px 100px;
+    /* 5 columns */
+
+
+    /* grid-template-columns: auto auto auto;  -  3 columns we have and it means all remaining width can divide into 3 equal parts */
+
+
+
+
+    /* grid-template(repeat) */
+    /* grid-template-rows: repeat(3, 1fr); 1fr means 1 fraction of the remaining space */
+
+    /* grid-template-columns: repeat(3, 1fr); here we want 3 columns 1fr means 1 fraction of the remaining space */
+
+
+
+
+
+   /* Grid Gaps: */
+   /* row-gap: 10px;
+   column-gap: 10px; */
+
+
+   /* shorthand: */
+   grid-gap: 10px 20px;
+   /* 10px for row-gap and 20px for column-gap */
+
+   grid-gap: 10px;
+   /* 10px for both row-gap and column-gap */
+
+
+
+
+
+   /* Common Properties of Grid:*/
+   justify-content: start;
+   /* justify-content: end; */
+   /* justify-content: center; */
+   /* justify-content: space-between; */
+
+
+   align-content: start;
+   /* align-content: end; */
+   /* align-content: center; */
+   /* align-content: space-between; */
+
+
+
+   place-items: center;
+   /* it will align the items in the center of the grid both horizontally and vertically */
+
+   
+
+ }
+
+
+ .item {
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    text-align: center;
+ }
+
+
+ .one {
+
+   /* Grid Columns: */
+   /* grid-column-start: 1; means it will start from 1st column */
+
+   /* grid-column-end: 3; means it will end at 3rd column */
+
+   grid-column: 1/3; /* it means it will start from 1st column and end at 3rd column */ 
+   
+
+   /* grid-column: start_col/ span number;  */
+   grid-column: 1/3; /* it means it will start from 1st column and span 3 columns */
+
+
+
+
+   /* Common Properties of Grid: here we give individually properties to each item */
+
+   justify-self: end; /* it will align the item to the end of the grid - horizontally */
+
+
+   align-self: end; /* it will align the item to the end of the grid - vertically */
+
+   place-self: start; /* it will align the item to the end of the grid both horizontally and vertically */
+ }
+
+
+
+ .two {
+   /* Grid row */
+   grid-row-start: 1;   /* it will start from 1st row */
+   grid-row-end: 3;     /* it will end at 3rd row */
+
+
+   /* shorthand */
+   grid-row: 1/3; /* it will start from 1st row and end at 3rd row */
+
+   /* grid-row: start_row/ span number; */
+   grid-row: 1/3; /* it will start from 1st row and span 3 rows */
+
+
+
+ }

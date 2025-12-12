@@ -1,0 +1,95 @@
+ h1 {
+     background-color: yellow;
+     border: 2px solid black;
+ }
+
+
+
+ /* The meaning of the following code is that if the width of the screen is 400px, then the background color of the h1 element will be red. */
+ @media (width: 400px) {
+     h1 {
+         background-color: red;
+         color: aliceblue;
+     }
+
+     div {
+         height: 100px;
+         width: 100px;
+         background-color: blue;
+     }
+ }
+
+
+
+ 
+
+
+
+ /* Min and Max */
+
+ @media (min-width:7400px) {
+     h1 {
+         background-color: rgb(163, 222, 15);
+         color: aliceblue;
+     }
+
+     div {
+         height: 100px;
+         width: 100px;
+         background-color: rgb(8, 191, 241);
+     }
+ }
+
+
+ @media (max-width: 400px) {
+     h1 {
+         background-color: rgb(240, 109, 230);
+         color: aliceblue;
+     }
+
+     div {
+         height: 100px;
+         width: 100px;
+         background-color: rgb(149, 131, 242);
+     }
+ }
+
+
+
+
+
+ /*  Mixing Min and Max width: */
+
+    @media (min-width: 400px) and (max-width: 800px) {
+        h1 {
+            background-color: moccasin;
+            color: aliceblue;
+        }
+    
+        div {
+            height: 100px;
+            width: 100px;
+            background-color: navy;
+        }
+    }
+
+
+
+
+
+
+
+/* Orientation: */
+
+@media (orientation: portrait) {
+    h1 {
+        background-color: burlywood;
+        color: aliceblue;
+    }
+
+    div {
+        height: 100px;
+        width: 100px;
+        background-color: rgb(215, 185, 16);
+    }
+}

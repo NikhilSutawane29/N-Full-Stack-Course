@@ -1,0 +1,198 @@
+
+
+<!-- CSS Animation:
+
+    - CSS animations make it possible to animate transitions from one CSS style configuration to another.
+
+    - Animations consist of two components, a style describing the CSS animation and a set of keyframes that indicate the start and end states of the animation’s style, as well as possible intermediate waypoints along the way.  
+
+    - To use CSS animation, you must first specify some keyframes for the animation. Keyframes hold what styles the element will have at certain times.
+
+
+
+    Syntax:
+
+    - in animation name we can use any name
+
+    @keyframes animation-name {
+        from { font-size: 12px; } - initial state
+        to { font-size: 36px; } - final state
+    }
+
+    - The @keyframes rule specifies the animation code. The animation is created by gradually changing from one set of CSS styles to another.
+
+
+
+
+
+
+
+
+
+    Animation Properties:
+
+    - animation-name: Specifies the name of the @keyframes animation.
+
+    - animation-duration: Specifies how many seconds or milliseconds an animation takes to complete one cycle.
+
+    - animation-timing-function: Specifies the speed curve of the animation.
+
+    - animation-delay: Specifies a delay for the start of an animation.
+
+    - animation-iteration-count: Specifies the number of times an animation should be played.
+
+    - animation-direction: Specifies whether an animation should be played forwards, backwards, or in alternate cycles.
+
+    - animation-fill-mode: Specifies a style for the target element when the animation is not playing (before it starts, after it ends, or both).
+
+    - animation-play-state: Specifies whether the animation is running or paused.
+
+
+
+
+
+
+    example for understanding animation-direction property:
+
+    animation-direction: normal - in this the object will move from left(start) to right(ending) (default).
+
+    animation-direction: reverse - in this the object will move from right to left.
+
+    animation-direction: alternate - in this the object will move from left to right and then right to left.
+
+    animation-direction: alternate-reverse - in this the object will move from right to left and then left to right.
+
+
+
+
+
+
+
+    ex :
+
+    animation-name: fontAnimation - here fontAnimation is the name of the keyframes.
+
+    animation-duration: 4s - here 4s is the time duration of the animation.
+
+    animation-timing-function: ease-in-out - here ease-in-out is the speed curve of the animation.
+
+    animation-delay: 2s - here 2s is the delay for the start of an animation.
+
+    animation-iteration-count: infinite - here infinite is the number of times an animation should be played.
+
+    animation-direction: alternate - here alternate is the direction of the animation.
+
+    animation-fill-mode: forwards - here forwards is the style for the target element when the animation is not playing.
+
+
+
+
+    
+
+
+
+
+
+
+    * Shorthand property for animation:
+
+    - The animation property is a shorthand property for the following animation properties:
+
+    - animation-name
+    - animation-duration
+    - animation-timing-function
+    - animation-delay
+    - animation-iteration-count
+    - animation-direction
+    - animation-fill-mode
+    - animation-play-state
+
+
+    Syntax:
+
+    animation: name duration timing-function delay iteration-count direction fill-mode play-state;
+
+    ex:
+
+    animation: fontAnimation 4s ease-in-out 2s infinite alternate forwards running;
+
+    - here fontAnimation is the name of the keyframes.
+    - here 4s is the time duration of the animation.
+    - here ease-in-out is the speed curve of the animation.
+    - here 2s is the delay for the start of an animation.
+    - here infinite is the number of times an animation should be played.
+    - here alternate is the direction of the animation.
+    - here forwards is the style for the target element when the animation is not playing.
+    - here running is the state of the animation.
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    * % in Animation:
+
+    - The % values in the keyframes are the percentage of the animation duration.
+
+
+    ex:
+
+    @keyframes fontAnimation {
+        0% { font-size: 12px; }
+        50% { font-size: 36px; }
+        100% { font-size: 12px; }
+    }
+
+
+
+
+
+
+-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Animations</h1>
+
+    <div class="box">this is a box</div>
+
+</body>
+</html>
