@@ -7,3 +7,11 @@ let fruits = [apple, banana, orange];
 
 module.exports = fruits;
 
+
+
+// Output:
+// [
+//   { name: 'apple', color: 'red' },
+//   { name: 'banana', color: 'yellow' },
+//   { name: 'orange', color: 'orange' }
+// ]
